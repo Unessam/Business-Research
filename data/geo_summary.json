@@ -1,0 +1,197 @@
+{
+ "gm": {
+  "pop": 2867719,
+  "households": 1178265,
+  "owner": 690547,
+  "social": 243382,
+  "private_rented": 244336,
+  "houses": 949534,
+  "flats": 228761
+ },
+ "district": {
+  "Bolton": {
+   "pop": 295957,
+   "households": 118787,
+   "owner": 73580,
+   "social": 23549,
+   "private_rented": 21658,
+   "houses": 102918,
+   "flats": 15867,
+   "median_osrm_min": 29.0,
+   "share_hh_within_25_freeflow": 0.1
+  },
+  "Bury": {
+   "pop": 193859,
+   "households": 80721,
+   "owner": 54296,
+   "social": 12044,
+   "private_rented": 14381,
+   "houses": 69120,
+   "flats": 11576,
+   "median_osrm_min": 26.5,
+   "share_hh_within_25_freeflow": 0.4
+  },
+  "Manchester": {
+   "pop": 551919,
+   "households": 214749,
+   "owner": 81611,
+   "social": 63272,
+   "private_rented": 69866,
+   "houses": 140118,
+   "flats": 74597,
+   "median_osrm_min": 11.5,
+   "share_hh_within_25_freeflow": 1.0
+  },
+  "Oldham": {
+   "pop": 242078,
+   "households": 93138,
+   "owner": 56643,
+   "social": 19748,
+   "private_rented": 16747,
+   "houses": 81631,
+   "flats": 11503,
+   "median_osrm_min": 23.1,
+   "share_hh_within_25_freeflow": 0.65
+  },
+  "Rochdale": {
+   "pop": 223764,
+   "households": 90211,
+   "owner": 54705,
+   "social": 18818,
+   "private_rented": 16688,
+   "houses": 78531,
+   "flats": 11691,
+   "median_osrm_min": 28.3,
+   "share_hh_within_25_freeflow": 0.25
+  },
+  "Salford": {
+   "pop": 269927,
+   "households": 115106,
+   "owner": 54703,
+   "social": 29220,
+   "private_rented": 31183,
+   "houses": 79999,
+   "flats": 35139,
+   "median_osrm_min": 17.2,
+   "share_hh_within_25_freeflow": 0.95
+  },
+  "Stockport": {
+   "pop": 294770,
+   "households": 126653,
+   "owner": 91516,
+   "social": 16847,
+   "private_rented": 18290,
+   "houses": 106087,
+   "flats": 20589,
+   "median_osrm_min": 19.5,
+   "share_hh_within_25_freeflow": 0.92
+  },
+  "Tameside": {
+   "pop": 231073,
+   "households": 99549,
+   "owner": 60844,
+   "social": 21131,
+   "private_rented": 17574,
+   "houses": 84314,
+   "flats": 15222,
+   "median_osrm_min": 16.3,
+   "share_hh_within_25_freeflow": 0.96
+  },
+  "Trafford": {
+   "pop": 235049,
+   "households": 96250,
+   "owner": 67027,
+   "social": 14419,
+   "private_rented": 14804,
+   "houses": 76770,
+   "flats": 19516,
+   "median_osrm_min": 20.9,
+   "share_hh_within_25_freeflow": 0.76
+  },
+  "Wigan": {
+   "pop": 329323,
+   "households": 143101,
+   "owner": 95622,
+   "social": 24334,
+   "private_rented": 23145,
+   "houses": 130046,
+   "flats": 13061,
+   "median_osrm_min": 35.9,
+   "share_hh_within_25_freeflow": 0.04
+  }
+ },
+ "bands_freeflow": {
+  "10": {
+   "pop": 281629,
+   "households": 110097,
+   "owner": 33657,
+   "social": 30669,
+   "private_rented": 45771,
+   "houses": 59997,
+   "flats": 50084
+  },
+  "15": {
+   "pop": 697111,
+   "households": 277762,
+   "owner": 116062,
+   "social": 68496,
+   "private_rented": 93204,
+   "houses": 179450,
+   "flats": 98308
+  },
+  "20": {
+   "pop": 1269259,
+   "households": 519239,
+   "owner": 262067,
+   "social": 120488,
+   "private_rented": 136684,
+   "houses": 374730,
+   "flats": 144517
+  },
+  "25": {
+   "pop": 1819303,
+   "households": 742268,
+   "owner": 401654,
+   "social": 169065,
+   "private_rented": 171549,
+   "houses": 562843,
+   "flats": 179460
+  },
+  "30": {
+   "pop": 2360081,
+   "households": 961399,
+   "owner": 539423,
+   "social": 210784,
+   "private_rented": 211192,
+   "houses": 752347,
+   "flats": 209102
+  },
+  "35": {
+   "pop": 2648644,
+   "households": 1084065,
+   "owner": 626817,
+   "social": 227517,
+   "private_rented": 229731,
+   "houses": 864062,
+   "flats": 220022
+  },
+  "40": {
+   "pop": 2792929,
+   "households": 1146400,
+   "owner": 667899,
+   "social": 238630,
+   "private_rented": 239871,
+   "houses": 920013,
+   "flats": 226397
+  },
+  "50": {
+   "pop": 2866327,
+   "households": 1177683,
+   "owner": 690072,
+   "social": 243334,
+   "private_rented": 244277,
+   "houses": 948965,
+   "flats": 228746
+  }
+ }
+}

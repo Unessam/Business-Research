@@ -1,0 +1,8 @@
+.venv/
+__pycache__/
+.DS_Store
+# full-text copies of third-party websites stay local (re-create with scripts/fetch_sites.py); short price/hours excerpts (_snip_*) are kept
+data/raw/web/*.txt
+data/raw/web/*.html
+!data/raw/web/_snip_*.txt
+!data/raw/web/govuk_*.txt

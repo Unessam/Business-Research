@@ -1,0 +1,74 @@
+{
+ "osrm_min": {
+  "Stockport SK1 3XE": 16.0,
+  "Didsbury Library M20": 15.5,
+  "Chorlton Library M21": 12.8,
+  "Sale Town Hall M33": 17.9,
+  "Altrincham Interchange WA14": 26.1,
+  "Cheadle Hulme station SK8": 22.7,
+  "Prestwich tram stop M25": 17.9,
+  "MediaCityUK M50": 12.2,
+  "Bury Interchange BL9": 27.1,
+  "Ashton-under-Lyne Interchange OL6": 15.7,
+  "Oldham Mumps OL1": 24.6,
+  "Rochdale Town Hall OL16": 28.2,
+  "Bolton Interchange BL1": 26.9,
+  "Wigan North Western WN1": 40.3,
+  "Eccles Interchange M30": 15.8,
+  "Urmston station M41": 19.3,
+  "Hyde Bus Station SK14": 14.2,
+  "Bramhall station SK7": 24.9
+ },
+ "slots": {
+  "weekday_18": {
+   "n": 18,
+   "low_factor": 1.28,
+   "mid_factor": 1.96,
+   "high_factor": 2.74
+  },
+  "weekday_20": {
+   "n": 10,
+   "low_factor": 0.97,
+   "mid_factor": 1.42,
+   "high_factor": 1.86
+  },
+  "saturday_11": {
+   "n": 12,
+   "low_factor": 1.0,
+   "mid_factor": 1.52,
+   "high_factor": 2.04
+  }
+ },
+ "reach": {
+  "weekday_18:mid_factor": {
+   "osrm_limit_min": 20.4,
+   "households": 532811,
+   "share": 0.45
+  },
+  "weekday_18:high_factor": {
+   "osrm_limit_min": 14.6,
+   "households": 258411,
+   "share": 0.22
+  },
+  "weekday_20:mid_factor": {
+   "osrm_limit_min": 28.2,
+   "households": 876797,
+   "share": 0.74
+  },
+  "weekday_20:high_factor": {
+   "osrm_limit_min": 21.5,
+   "households": 586351,
+   "share": 0.5
+  },
+  "saturday_11:mid_factor": {
+   "osrm_limit_min": 26.3,
+   "households": 801276,
+   "share": 0.68
+  },
+  "saturday_11:high_factor": {
+   "osrm_limit_min": 19.6,
+   "households": 496557,
+   "share": 0.42
+  }
+ }
+}

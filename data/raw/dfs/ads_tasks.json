@@ -1,0 +1,44 @@
+{
+ "gm_all": {
+  "id": "12021208-3363-0110-0000-27fa09b3d941",
+  "posted": "2026-12-02",
+  "endpoint": "/v3/keywords_data/google_ads/search_volume/task_post",
+  "cost_usd": 0.06,
+  "settings": {
+   "location": "Greater Manchester,England,United Kingdom (9041112, County)",
+   "language": "en",
+   "search_partners": false,
+   "date_from": "2023-01-01",
+   "date_to": "2026-10-31",
+   "keywords": 967
+  }
+ },
+ "gm_gap": {
+  "id": "12021239-3363-0110-0000-2526c4d7799d",
+  "posted": "2026-12-02",
+  "endpoint": "/v3/keywords_data/google_ads/search_volume/task_post",
+  "cost_usd": 0.06,
+  "settings": {
+   "location": "Greater Manchester,England,United Kingdom (9041112, County)",
+   "language": "en",
+   "search_partners": false,
+   "date_from": "2023-01-01",
+   "date_to": "2026-10-31",
+   "keywords": 159
+  }
+ },
+ "gm_highticket": {
+  "id": "12021245-3363-0110-0000-d92f77fdb43d",
+  "posted": "2026-12-02",
+  "endpoint": "/v3/keywords_data/google_ads/search_volume/task_post",
+  "cost_usd": 0.06,
+  "settings": {
+   "location": "Greater Manchester,England,United Kingdom (9041112, County)",
+   "language": "en",
+   "search_partners": false,
+   "date_from": "2023-01-01",
+   "date_to": "2026-10-31",
+   "keywords": 55
+  }
+ }
+}

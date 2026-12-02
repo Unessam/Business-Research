@@ -1,0 +1,813 @@
+query,captured,name,rating,reviews,category,hours_today,phone,domain,website,sponsored,online_booking
+blinds_manchester,2026-12-02T12:25:07,Scarlet Blinds and Shutters,5.0,1,Sponsored,Open · Closes 8 pm ,0161 706 2233,,,True,False
+blinds_manchester,2026-12-02T12:25:07,The Blind Guy (MCR) Ltd,5.0,254,Sponsored,Open · Closes 4:30 pm ,0161 884 0168,,,True,False
+blinds_manchester,2026-12-02T12:25:07,The Blind Guy (MCR) Ltd,5.0,255,Blinds shop,Open · Closes 4:30 pm ,0161 394 2634,,,False,False
+blinds_manchester,2026-12-02T12:25:07,Just Blinds and Shutters Manchester,4.6,232,Just Blinds and Shutters Manchester,Open · Closes 7 pm ,0161 444 3667,,,False,False
+blinds_manchester,2026-12-02T12:25:07,GO WINDOW BLINDS,4.8,21,GO WINDOW BLINDS,Open · Closes 5:30 pm ,0161 272 9696,,,False,False
+blinds_manchester,2026-12-02T12:25:07,KHC Shutters and Blinds,4.9,94,KHC Shutters and Blinds,Open · Closes 5 pm ,0800 774 7587,,,False,False
+blinds_manchester,2026-12-02T12:25:07,Logan Shutters and Blinds Manchester,5.0,84,Logan Shutters and Blinds Manchester,Open · Closes 3 pm ,07557 133704,,,False,False
+blinds_manchester,2026-12-02T12:25:07,Easyblinds123,4.7,56,Blinds shop,Open · Closes 7 pm ,0161 956 8660,,,False,False
+blinds_manchester,2026-12-02T12:25:07,Fairline Blinds,4.3,36,Fairline Blinds,Open · Closes 6 pm ,07773 447176,,,False,False
+blinds_manchester,2026-12-02T12:25:07,Archer Blinds,4.9,147,Blinds Manchester,Open · Closes 5 pm ,0161 653 3800,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,The Blind Guy (MCR) Ltd,5.0,255,Blinds shop,Open · Closes 4:30 pm ,0161 394 2634,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Just Blinds and Shutters Manchester,4.6,232,Just Blinds and Shutters Manchester,Open · Closes 7 pm ,0161 444 3667,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,GO WINDOW BLINDS,4.8,21,GO WINDOW BLINDS,Open · Closes 5:30 pm ,0161 272 9696,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,KHC Shutters and Blinds,4.9,94,KHC Shutters and Blinds,Open · Closes 5 pm ,0800 774 7587,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Homefair Blinds & Shutters,3.0,22,Homefair Blinds & Shutters,Open · Closes 5 pm ,0161 231 8855,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Fairline Blinds,4.3,36,Fairline Blinds,Open · Closes 6 pm ,07773 447176,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Archer Blinds,4.9,147,Blinds Manchester,Open · Closes 5 pm ,0161 653 3800,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Easyblinds123,4.7,56,Blinds shop,Open · Closes 7 pm ,0161 956 8660,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Logan Shutters and Blinds Manchester,5.0,84,Logan Shutters and Blinds Manchester,Open · Closes 3 pm ,07557 133704,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,A M Blinds & Shutters,4.5,28,A M Blinds & Shutters,Open · Closes 4 pm ,0161 370 9627,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Smiths Blinds - Curtains & Shutters,4.8,392,Smiths Blinds - Curtains & Shutters,Open · Closes 5 pm ,0161 737 7070,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Find A Blind,4.4,53,Find A Blind,Open · Closes 4 pm ,0161 773 7171,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Middleton Blinds and Shutters,4.5,78,Middleton Blinds and Shutters,Open · Closes 4:30 pm ,0161 654 6767,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Valentina Blinds,4.9,114,Valentina Blinds,Open · Closes 8 pm ,07564 686883,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Blinds Factory,5.0,24,Blinds Factory,Open 24 hours,0161 564 2428,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Scarlet Blinds and Shutters,5.0,69,Scarlet Blinds and Shutters,Open · Closes 8 pm ,0161 706 2233,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,MCR Blinds,4.3,45,MCR Blinds,Open · Closes 5 pm ,07936 369692,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Charisma Blinds & shutters,4.8,112,Charisma Blinds & shutters,Open · Closes 4:30 pm ,0161 766 4144,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Homefair Blinds & Shutters,3.5,79,Homefair Blinds & Shutters,Open · Closes 5 pm ,0161 337 8855,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Expression Blinds,5.0,8,Expression Blinds,Open · Closes 5:30 pm ,0161 241 9686,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Manchester Blinds,4.2,5,Manchester Blinds,Open · Closes 5 pm ,,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,The Curtain Fitters Com,5.0,2,The Curtain Fitters Com,Open · Closes 6 pm ,0161 445 9752,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Sublime Shutters,5.0,207,Sublime Shutters,Open · Closes 5 pm ,0161 401 4551,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Mr blinds,5.0,315,Mr blinds,Open · Closes 12 am ,07530 000005,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,The Blind Man,4.2,38,The Blind Man,,0161 790 2005,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Shutter prices.com,5.0,66,Blinds shop,Open · Closes 8:30 pm ,07417 437570,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Lightoak Blinds,4.9,45,Lightoak Blinds,Open · Closes 5 pm ,07341 381962,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Tameside Blinds,4.3,67,Tameside Blinds,Open · Closes 5 pm ,0161 343 1309,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,The Blind Man,4.6,30,The Blind Man,Open · Closes 5 pm ,0161 488 4340,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Sunbright Blinds,4.6,56,Sunbright Blinds,Open · Closes 5 pm ,0161 748 7771,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,The Joinery Shutter Co.,4.9,102,Blinds shop,Open · Closes 7 pm ,0161 920 8798,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Gemini Blinds,4.8,29,Gemini Blinds,Open · Closes 3:30 pm ,0161 477 5230,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Kate Barrow - Bespoke Fabric Creations,4.7,22,Kate Barrow - Bespoke Fabric Creations,Open · Closes 5:30 pm ,0161 312 6527,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Crafted Shutters,5.0,266,Crafted Shutters,Open · Closes 6 pm ,0161 920 7777,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Post My Blinds Ltd,4.3,922,Post My Blinds Ltd,,,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Eagle Interiors,4.9,68,Eagle Interiors,Open · Closes 5 pm ,0330 320 4466,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Joanne Smith Interiors,5.0,8,Joanne Smith Interiors,Open · Closes 5 pm ,07709 786279,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,The Blind Guy (MCR) Ltd,5.0,254,Sponsored,Open · Closes 4:30 pm ,0161 884 0168,,,True,False
+blinds_manchester2,2026-12-02T12:27:14,Apple Blinds,3.8,28,Apple Blinds,Open · Closes 5 pm ,0161 976 1488,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Arbry House,4.7,7,Arbry House,,,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Fabrics Of Chester,4.9,15,Fabrics Of Chester,Open · Closes 4 pm ,0161 773 7171,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Heavenly Blinds,4.9,26,Heavenly Blinds,Open · Closes 6 pm ,0800 193 3707,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Pure Shutters,5.0,31,Pure Shutters,Open · Closes 6 pm ,0161 611 0024,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,The Curtain Fitters,3.9,14,The Curtain Fitters,Open · Closes 7 pm ,0161 445 9752,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,A&M Curtain Fitters,5.0,80,A&M Curtain Fitters,Open · Closes 5 pm ,07857 902674,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,New Look Blinds Limited,4.9,188,New Look Blinds Limited,Open · Closes 5 pm ,0330 635 5555,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,The Curtain Studio,4.5,8,The Curtain Studio,Open · Closes 4 pm ,0161 748 1221,,,False,False
+blinds_manchester2,2026-12-02T12:27:14,Bauhaus Blinds and Shutters,5.0,298,Bauhaus Blinds and Shutters,Open · Closes 2:30 pm ,07817 417831,,,False,False
+carpet_manchester,2026-12-02T12:23:36,"""Lemon Breeze"" Ltd. Carpet & Upholstery cleaning Manchester and surrounding areas",5.0,537,Carpet cleaning service,Open 24 hours,07450 524034,lemon-breeze.co.uk,https://www.lemon-breeze.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Prestige Refresh,5.0,204,Prestige Refresh,Open 24 hours,0161 667 5252,prestigerefresh.co.uk,https://prestigerefresh.co.uk/carpet-cleaners/greater-manchester/manchester/,False,False
+carpet_manchester,2026-12-02T12:23:36,Man & Machine,5.0,76,Carpet Cleaning Manchester,Open 24 hours,07774 502832,man-machine-cleaning.co.uk,https://man-machine-cleaning.co.uk/,False,True
+carpet_manchester,2026-12-02T12:23:36,CKLK Carpet and Sofa Cleaning Manchester LTD,5.0,798,CKLK Carpet and Sofa Cleaning Manchester LTD,Open · Closes 10 pm ,07512 025840,cklkcarpetandsofacleaningmanchester.co.uk,https://cklkcarpetandsofacleaningmanchester.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Cleaners With Pride,4.9,851,Cleaners With Pride,Open 24 hours,07840 017649,cleanerswithpride.co.uk,https://www.cleanerswithpride.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Heros Carpet Clean manchester,4.7,12,Heros Carpet Clean manchester,Open · Closes 10 pm ,0161 410 9768,heroscarpetcleanmanchester.co.uk,https://www.heroscarpetcleanmanchester.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Carpet Cleaning In Stockport,5.0,147,Carpet Cleaning In Stockport,Open 24 hours,07554 933028,carpetcleaninginstockport.co.uk,https://www.carpetcleaninginstockport.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Carpet Cleaner In Manchester,5.0,7,Carpet Cleaner In Manchester,Open 24 hours,07554 933028,carpetcleanerinmanchester.co.uk,https://carpetcleanerinmanchester.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Pure & Sure,5.0,161,Pure & Sure,Open · Closes 5 pm ,07538 791353,pureandsure.co.uk,http://www.pureandsure.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,MT cleaning services Manchester,5.0,1,MT cleaning services Manchester,,07831 982267,site-jadyxaym8.godaddysites.com,https://site-jadyxaym8.godaddysites.com/,False,False
+carpet_manchester,2026-12-02T12:23:36,Clean Fresh UK,5.0,11,Clean Fresh UK,Open · Closes 10 pm ,07940 390452,cleanfreshuk.com,http://www.cleanfreshuk.com/,False,False
+carpet_manchester,2026-12-02T12:23:36,The Manchester Carpet Cleaner,5.0,268,The Manchester Carpet Cleaner,Open · Closes 8 pm ,0161 885 2118,themanchestercarpetcleaner.co.uk,https://www.themanchestercarpetcleaner.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Kinderlee Cleaning,5.0,110,Kinderlee Cleaning,Open 24 hours,0161 438 6021,kinderleecleaning.co.uk,http://www.kinderleecleaning.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Venia Cleaning Co,4.9,25,Venia Cleaning Co,Open 24 hours,0161 706 2428,veniacleaning.co.uk,https://veniacleaning.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Aaron's Carpet Cleaning Manchester,5.0,1,Carpet cleaning service,Open · Closes 4 pm ,07361 854109,aaronscarpetcleaning.co.uk,https://aaronscarpetcleaning.co.uk/locations/greater-manchester/manchester/,False,False
+carpet_manchester,2026-12-02T12:23:36,Natalia Carpet Sheriff LTD,5.0,674,Natalia Carpet Sheriff LTD,Open · Closes 8 pm ,07825 581722,nataliacarpetsheriff.co.uk,https://www.nataliacarpetsheriff.co.uk/,False,True
+carpet_manchester,2026-12-02T12:23:36,FirstMaid Cleaners,4.3,188,FirstMaid Cleaners,Open · Closes 6 pm ,,firstmaid.co.uk,https://firstmaid.co.uk/,False,True
+carpet_manchester,2026-12-02T12:23:36,Orange Force Carpet & Upholstery Cleaning Service Manchester,5.0,7,Orange Force Carpet & Upholstery Cleaning Service Manchester,Open · Closes 6 pm ,07842 988624,onlynewmobile.wixsite.com,https://onlynewmobile.wixsite.com/website,False,False
+carpet_manchester,2026-12-02T12:23:36,Carpet Cleaning Manchester,,0,Carpet Cleaning Manchester,Open · Closes 5 pm ,07790 019243,carpetcleaning-manchester.co.uk,http://carpetcleaning-manchester.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,MCR Carpet and Floor Care,5.0,10,MCR Carpet and Floor Care,Open · Closes 8 pm ,07810 808077,mcrfloorcare.co.uk,https://mcrfloorcare.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,White Regal Cleaning Services,4.8,31,White Regal Cleaning Services,Open · Closes 8 pm ,0161 399 1632,whiteregal.co.uk,http://www.whiteregal.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Ivory Cleaning Company,4.8,20,Ivory Cleaning Company,Open · Closes 10 pm ,0161 393 9247,ivorycleaning.co.uk,https://www.ivorycleaning.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Olico Commercial Cleaning,5.0,448,Olico Commercial Cleaning,Open · Closes 7 pm ,0330 133 1094,olico.co.uk,http://www.olico.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Isla Rose cleaning services LTD,4.6,40,Isla Rose cleaning services LTD,Open · Closes 8 pm ,07880 877259,rafikicleaningservices.co.uk,http://rafikicleaningservices.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Frontline Cleaners Manchester.,4.8,50,Carpet cleaning service,Open · Closes 7 pm ,07513 442399,frontlineexpress.co.uk,https://frontlineexpress.co.uk/,False,True
+carpet_manchester,2026-12-02T12:23:36,Atlas Dry cleaning laundrette and tailoring services Manchester,4.3,207,Atlas Dry cleaning laundrette and tailoring services Manchester,Open · Closes 9 pm ,0161 256 4545,,,False,False
+carpet_manchester,2026-12-02T12:23:36,Dreamland Flooring & Furniture,4.4,349,Dreamland Flooring & Furniture,Open · Closes 6 pm ,0161 256 4033,dream-land.co.uk,https://dream-land.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Alpo Cleaning Solutions Ltd,4.4,12,Alpo Cleaning Solutions Ltd,Open · Closes 6 pm ,07519 930485,alpocleaning.com,http://alpocleaning.com/,False,False
+carpet_manchester,2026-12-02T12:23:36,Genie Cleans,5.0,4,Genie Cleans,Open · Closes 5 pm ,07340 483663,,,False,False
+carpet_manchester,2026-12-02T12:23:36,Manchester House Cleaning Services,4.9,205,Manchester House Cleaning Services,Open 24 hours,0161 676 2888,manchesterhousecleaningservices.co.uk,https://www.manchesterhousecleaningservices.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Quest Clean Ltd,5.0,42,Quest Clean Ltd,Open · Closes 6 pm ,0161 394 0869,questclean.co.uk,https://www.questclean.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Paul Anderson Carpet and Upholstery Cleaning,5.0,120,Paul Anderson Carpet and Upholstery Cleaning,Open · Closes 8 pm ,07795 278379,paulandersonservices.co.uk,https://paulandersonservices.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Profresh,5.0,27,Profresh,Open · Closes 9 pm ,07742 369231,pro-fresh.co.uk,http://www.pro-fresh.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Carpet Cleaning Trafford,5.0,49,Carpet Cleaning Trafford,Open · Closes 5 pm ,07855 114660,carpetcleantrafford.co.uk,http://carpetcleantrafford.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Manchester Contractors,4.3,34,Manchester Contractors,Open 24 hours,0330 122 2919,manchestercontractors.co.uk,http://www.manchestercontractors.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Apartment Clean UK,4.8,15,Apartment Clean UK,Open 24 hours,07554 933028,apartmentclean.co.uk,https://www.apartmentclean.co.uk/end-of-tenancy-cleaning-manchester/,False,False
+carpet_manchester,2026-12-02T12:23:36,Total Clean Manchester,4.3,6,Total Clean Manchester,Open now,0161 207 2013,totalclean.co.uk,https://www.totalclean.co.uk/manchester/,False,False
+carpet_manchester,2026-12-02T12:23:36,Cleaniq Services,5.0,22,Cleaniq Services,Open · Closes 6 pm ,07846 726428,cleaniqservices.com,https://www.cleaniqservices.com/services,False,False
+carpet_manchester,2026-12-02T12:23:36,Doctor Carpet North West LTD,5.0,140,Doctor Carpet North West LTD,Open · Closes 5:30 pm ,0161 442 9444,doctorcarpet.co.uk,http://www.doctorcarpet.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,A&K Cleaning And Services Ltd.,5.0,8,House cleaning service,Open 24 hours,07480 257737,ankcleaningservices.com,https://ankcleaningservices.com/,False,False
+carpet_manchester,2026-12-02T12:23:36,Universal Cleaning North West,4.8,113,Universal Cleaning North West,Open 24 hours,07960 298471,universalcleaningnorthwest.co.uk,http://universalcleaningnorthwest.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Best Cleaners LTD,5.0,39,Best Cleaners LTD,Open 24 hours,07352 003376,,,False,False
+carpet_manchester,2026-12-02T12:23:36,A Star Cleaning Specialists,4.9,120,A Star Cleaning Specialists,Open · Closes 6 pm ,07470 669502,astarcleaningspecialists.co.uk,http://www.astarcleaningspecialists.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Local Rug Cleaner,,0,Local Rug Cleaner,Open · Closes 6 pm ,0161 711 0121,localrugcleaner.co.uk,http://localrugcleaner.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Manchester Carpet Cleaning Services,,0,Manchester Carpet Cleaning Services,Open 24 hours,07828 703002,,,False,False
+carpet_manchester,2026-12-02T12:23:36,The Professional Cleaning Co,4.8,68,The Professional Cleaning Co,Open · Closes 6 pm ,0161 307 3373,theprofessionalcleaningcompany.co.uk,https://www.theprofessionalcleaningcompany.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,anyVision,5.0,40,anyVision,Open 24 hours,07424 974209,,,False,False
+carpet_manchester,2026-12-02T12:23:36,Deluxe Dry Carpet Cleaning,4.9,43,Deluxe Dry Carpet Cleaning,Open · Closes 6 pm ,0161 768 0208,deluxedrycarpet.co.uk,http://www.deluxedrycarpet.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Clean Genesis Limited,5.0,9,Clean Genesis Limited,Open · Closes 6 pm ,07810 239793,cleangenesis.co.uk,https://www.cleangenesis.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,AZ Carpet & Upholstery Cleaning,4.9,177,AZ Carpet & Upholstery Cleaning,Open 24 hours,07800 835086,azcarpetcleaning.co.uk,https://azcarpetcleaning.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Platinum 5 Cleaning,4.5,75,Carpet cleaning service,Open · Closes 10 pm ,0161 327 3859,platinum5cleaning.co.uk,http://www.platinum5cleaning.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,WinVerse Limited,4.9,58,WinVerse Limited,Open 24 hours,0161 821 0317,winverse.co.uk,https://www.winverse.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Prestige Carpet Cleaning,5.0,64,Prestige Carpet Cleaning,Open · Closes 6 pm ,07415 298431,bestmanchestercarpetcleaning.co.uk,http://bestmanchestercarpetcleaning.co.uk/,False,False
+carpet_manchester,2026-12-02T12:23:36,Steam Pro Max - Carpet & Upholstery Deep Clean,5.0,442,Steam Pro Max - Carpet & Upholstery Deep Clean,Open · Closes 11:45 pm ,07384 585636,steampromax.co.uk,http://steampromax.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Carpet Cleaning In Stockport,5.0,147,Carpet Cleaning In Stockport,Open 24 hours,07554 933028,carpetcleaninginstockport.co.uk,https://www.carpetcleaninginstockport.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,AZ Carpet & Upholstery Cleaning,4.9,177,AZ Carpet & Upholstery Cleaning,Open 24 hours,07800 835086,azcarpetcleaning.co.uk,https://azcarpetcleaning.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Heaton Carpet Cleaning,4.8,93,Heaton Carpet Cleaning,Open · Closes 8 pm ,07445 996288,,,False,False
+carpet_stockport,2026-12-02T12:23:41,Doctor Carpet North West LTD,5.0,140,Doctor Carpet North West LTD,Open · Closes 5:30 pm ,0161 442 9444,doctorcarpet.co.uk,http://www.doctorcarpet.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Cheshire Carpet Cleaners,4.9,196,Cheshire Carpet Cleaners,Open · Closes 7 pm ,07779 326715,cheshirecarpetcleaners.com,http://www.cheshirecarpetcleaners.com/,False,False
+carpet_stockport,2026-12-02T12:23:41,"""Lemon Breeze"" Ltd. Carpet & Upholstery cleaning Manchester and surrounding areas",5.0,537,Carpet cleaning service,Open 24 hours,07450 524034,lemon-breeze.co.uk,https://www.lemon-breeze.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Platinum Floor Restoration Ltd,5.0,90,Platinum Floor Restoration Ltd,Open 24 hours,07745 759635,platinumcleaningcare.com,http://www.platinumcleaningcare.com/,False,False
+carpet_stockport,2026-12-02T12:23:41,Specialist Deep Cleaning Services,5.0,21,Specialist Deep Cleaning Services,Open 24 hours,0161 399 2473,specialistdeepcleaninguk.co.uk,https://specialistdeepcleaninguk.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,The Big Orange Cleaning Company,4.7,18,The Big Orange Cleaning Company,Open 24 hours,0161 885 2118,thebigorangecleaningcompany.co.uk,https://thebigorangecleaningcompany.co.uk/contact-us.php,False,False
+carpet_stockport,2026-12-02T12:23:41,Enviro Clean Stockport,5.0,134,Enviro Clean Stockport,Open 24 hours,07837 619621,envirocleanstockport.co.uk,https://envirocleanstockport.co.uk/,False,True
+carpet_stockport,2026-12-02T12:23:41,Man & Machine,5.0,76,Carpet Cleaning Manchester,Open 24 hours,07774 502832,man-machine-cleaning.co.uk,https://man-machine-cleaning.co.uk/,False,True
+carpet_stockport,2026-12-02T12:23:41,CKLK Carpet and Sofa Cleaning Manchester LTD,5.0,798,CKLK Carpet and Sofa Cleaning Manchester LTD,Open · Closes 10 pm ,07512 025840,cklkcarpetandsofacleaningmanchester.co.uk,https://cklkcarpetandsofacleaningmanchester.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Prestige Refresh,5.0,204,Prestige Refresh,Open 24 hours,0161 667 5252,prestigerefresh.co.uk,https://prestigerefresh.co.uk/carpet-cleaners/greater-manchester/manchester/,False,False
+carpet_stockport,2026-12-02T12:23:41,Pure & Sure,5.0,161,Pure & Sure,Open · Closes 5 pm ,07538 791353,pureandsure.co.uk,http://www.pureandsure.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Bramhall Carpet Cleaners,5.0,17,Bramhall Carpet Cleaners,Open · Closes 5:30 pm ,07769 687462,bramhallcarpetcleaners.co.uk,http://bramhallcarpetcleaners.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,CSK Carpet Cleaning Specialist,4.9,27,CSK Carpet Cleaning Specialist,Open 24 hours,07800 835086,,,False,False
+carpet_stockport,2026-12-02T12:23:41,Albert's Carpet & Upholstery Cleaning,5.0,41,Carpet cleaning service,Open · Closes 9 pm ,07423 755922,albertscarpetcleaning.co.uk,https://albertscarpetcleaning.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Aaron's Carpet Cleaning Stockport,,0,No reviews,Open · Closes 4 pm ,07361 854109,aaronscarpetcleaning.co.uk,https://aaronscarpetcleaning.co.uk/locations/greater-manchester/stockport/,False,False
+carpet_stockport,2026-12-02T12:23:41,Cleaners With Pride,4.9,851,Cleaners With Pride,Open 24 hours,07840 017649,cleanerswithpride.co.uk,https://www.cleanerswithpride.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,KCP Cleans LTD,4.8,63,KCP Cleans LTD,Open 24 hours,0161 399 5738,kcpcleans.com,https://kcpcleans.com/,False,False
+carpet_stockport,2026-12-02T12:23:41,Alpo Cleaning Solutions Ltd,4.4,12,Alpo Cleaning Solutions Ltd,Open · Closes 6 pm ,07519 930485,alpocleaning.com,http://alpocleaning.com/,False,False
+carpet_stockport,2026-12-02T12:23:41,Carpet Cleaner In Manchester,5.0,7,Carpet Cleaner In Manchester,Open 24 hours,07554 933028,carpetcleanerinmanchester.co.uk,https://carpetcleanerinmanchester.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Stockport & Tameside Carpet Cleaning Services,,0,Stockport & Tameside Carpet Cleaning Services,Open · Closes 8 pm ,07947 599339,,,False,False
+carpet_stockport,2026-12-02T12:23:41,Squeaky Pro Services,5.0,52,Squeaky Pro Services,Open · Closes 7 pm ,07990 309507,squeakyproservices.co.uk,https://www.squeakyproservices.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Orange Force Carpet & Upholstery Cleaning Service Manchester,5.0,7,Orange Force Carpet & Upholstery Cleaning Service Manchester,Open · Closes 6 pm ,07842 988624,onlynewmobile.wixsite.com,https://onlynewmobile.wixsite.com/website,False,False
+carpet_stockport,2026-12-02T12:23:41,Sweep and Swab Stockport,5.0,1,Sweep and Swab Stockport,Open 24 hours,0161 823 0310,sweepandswabstockport.co.uk,https://www.sweepandswabstockport.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Kinderlee Cleaning,5.0,110,Kinderlee Cleaning,Open 24 hours,0161 438 6021,kinderleecleaning.co.uk,http://www.kinderleecleaning.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Apartment Clean UK,4.8,15,Apartment Clean UK,Open 24 hours,07554 933028,apartmentclean.co.uk,https://www.apartmentclean.co.uk/end-of-tenancy-cleaning-manchester/,False,False
+carpet_stockport,2026-12-02T12:23:41,Houseproud cleaning services,5.0,4,Houseproud cleaning services,Open · Closes 9 pm ,0161 292 5047,houseproudstockport.co.uk,http://www.houseproudstockport.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Stockport Carpet Centre Ltd,4.6,135,Stockport Carpet Centre Ltd,Open · Closes 2 pm ,0161 474 1999,,,False,False
+carpet_stockport,2026-12-02T12:23:41,Stockport Clean Co,5.0,125,Stockport Clean Co,Open · Closes 8 pm ,07488 488074,,,False,False
+carpet_stockport,2026-12-02T12:23:41,The Carpet Cleaners North West Ltd,5.0,417,The Carpet Cleaners North West Ltd,Open 24 hours,0161 884 0718,thecarpetcleanersnorthwestuk.co.uk,https://www.thecarpetcleanersnorthwestuk.co.uk/carpet-cleaning/manchester/gmb/,False,False
+carpet_stockport,2026-12-02T12:23:41,Clean2shine services,4.6,11,Cleaning service,Open · Closes 8 pm ,07568 569987,,,False,False
+carpet_stockport,2026-12-02T12:23:41,Moor Carpet Cleaning,5.0,23,Moor Carpet Cleaning,Open 24 hours,07538 883181,moorcarpetcleaning.co.uk,http://www.moorcarpetcleaning.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,FirstMaid Cleaners,4.3,188,FirstMaid Cleaners,Open · Closes 6 pm ,,firstmaid.co.uk,https://firstmaid.co.uk/,False,True
+carpet_stockport,2026-12-02T12:23:41,Care4ul Cleaners Ltd,5.0,78,Sponsored,Open · Closes 5 pm ,07783 350850,,,True,False
+carpet_stockport,2026-12-02T12:23:41,Deluxe Dry Carpet Cleaning,4.9,43,Deluxe Dry Carpet Cleaning,Open · Closes 6 pm ,0161 768 0208,deluxedrycarpet.co.uk,http://www.deluxedrycarpet.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Vitan Clean Uk,5.0,2,Vitan Clean Uk,Open 24 hours,07979 278621,,,False,False
+carpet_stockport,2026-12-02T12:23:41,Jason Hughes Carpet Fitter,5.0,59,Jason Hughes Carpet Fitter,Open · Closes 6:30 pm ,07971 314099,expertcarpetfitter.co.uk,http://www.expertcarpetfitter.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Squeaky Klean,3.0,2,Squeaky Klean,Open · Closes 5 pm ,07450 713713,squeakyklean.uk,https://www.squeakyklean.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Isla Rose cleaning services LTD,4.6,40,Isla Rose cleaning services LTD,Open · Closes 8 pm ,07880 877259,rafikicleaningservices.co.uk,http://rafikicleaningservices.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,The Manchester Carpet Cleaner,5.0,268,The Manchester Carpet Cleaner,Open · Closes 8 pm ,0161 885 2118,themanchestercarpetcleaner.co.uk,https://www.themanchestercarpetcleaner.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Olympic Carpet Cleaning Stockport,5.0,442,Olympic Carpet Cleaning Stockport,Open · Closes 5 pm ,07568 334550,olympiccarpetcleaning.co.uk,http://www.olympiccarpetcleaning.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,White Regal Cleaning Services,4.8,31,White Regal Cleaning Services,Open · Closes 8 pm ,0161 399 1632,whiteregal.co.uk,http://www.whiteregal.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Q Cleaning,5.0,17,Q Cleaning,Open · Closes 6 pm ,0161 333 0496,qcleaning.uk,http://qcleaning.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Quest Clean Ltd,5.0,42,Quest Clean Ltd,Open · Closes 6 pm ,0161 394 0869,questclean.co.uk,https://www.questclean.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Carpets Stockport,4.9,41,Carpets Stockport,Open · Closes 5 pm ,0161 711 0808,carpets.land,http://carpets.land/,False,True
+carpet_stockport,2026-12-02T12:23:41,The NuLife Group Limited,4.1,18,The NuLife Group Limited,Open · Closes 4:30 pm ,0161 480 4848,nulife.co.uk,https://nulife.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,A Plus,,0,A Plus,,07598 395639,,,False,False
+carpet_stockport,2026-12-02T12:23:41,Dreamland Flooring & Furniture,4.4,349,Dreamland Flooring & Furniture,Open · Closes 6 pm ,0161 256 4033,dream-land.co.uk,https://dream-land.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,Manchester Contractors,4.3,34,Manchester Contractors,Open 24 hours,0330 122 2919,manchestercontractors.co.uk,http://www.manchestercontractors.co.uk/,False,False
+carpet_stockport,2026-12-02T12:23:41,AJ Multiclean Ltd,5.0,11,AJ Multiclean Ltd,Open · Closes 6 pm ,07765 543726,,,False,False
+carpet_stockport,2026-12-02T12:23:41,Aaron's Carpet Cleaning Manchester,5.0,1,Carpet cleaning service,Open · Closes 4 pm ,07361 854109,aaronscarpetcleaning.co.uk,https://aaronscarpetcleaning.co.uk/locations/greater-manchester/manchester/,False,False
+carpet_stockport,2026-12-02T12:23:41,Poppies Domestic Cleaning Services In Stockport,4.3,19,Poppies Domestic Cleaning Services In Stockport,Open · Closes 5 pm ,0161 300 4530,poppies.co.uk,http://www.poppies.co.uk/stockport,False,False
+carpet_stockport,2026-12-02T12:23:41,Total Clean Manchester,4.3,6,Total Clean Manchester,Open now,0161 207 2013,totalclean.co.uk,https://www.totalclean.co.uk/manchester/,False,False
+carpet_stockport,2026-12-02T12:23:41,Natalia Carpet Sheriff LTD,5.0,674,Natalia Carpet Sheriff LTD,Open · Closes 8 pm ,07825 581722,nataliacarpetsheriff.co.uk,https://www.nataliacarpetsheriff.co.uk/,False,True
+eot_manchester,2026-12-02T12:23:47,Cleaners With Pride,4.9,851,Cleaners With Pride,Open 24 hours,07840 017649,cleanerswithpride.co.uk,https://www.cleanerswithpride.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Manchester House Cleaning Services,4.9,205,Manchester House Cleaning Services,Open 24 hours,0161 676 2888,manchesterhousecleaningservices.co.uk,https://www.manchesterhousecleaningservices.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Apartment Clean UK,4.8,15,Apartment Clean UK,Open 24 hours,07554 933028,apartmentclean.co.uk,https://www.apartmentclean.co.uk/end-of-tenancy-cleaning-manchester/,False,False
+eot_manchester,2026-12-02T12:23:47,FirstMaid Cleaners,4.3,188,FirstMaid Cleaners,Open · Closes 6 pm ,,firstmaid.co.uk,https://firstmaid.co.uk/,False,True
+eot_manchester,2026-12-02T12:23:47,The Professional Cleaning Co,4.8,68,The Professional Cleaning Co,Open · Closes 6 pm ,0161 307 3373,theprofessionalcleaningcompany.co.uk,https://www.theprofessionalcleaningcompany.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Kinderlee Cleaning,5.0,110,Kinderlee Cleaning,Open 24 hours,0161 438 6021,kinderleecleaning.co.uk,http://www.kinderleecleaning.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Homeclean Manchester,4.3,63,Homeclean Manchester,Open · Closes 7:30 pm ,0161 241 2761,homeclean.co.uk,http://www.homeclean.co.uk/manchester/,False,False
+eot_manchester,2026-12-02T12:23:47,Pure & Sure,5.0,161,Pure & Sure,Open · Closes 5 pm ,07538 791353,pureandsure.co.uk,http://www.pureandsure.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Frontline Cleaners Manchester.,4.8,50,Cleaners,Open · Closes 7 pm ,07513 442399,frontlineexpress.co.uk,https://frontlineexpress.co.uk/,False,True
+eot_manchester,2026-12-02T12:23:47,Thoroughclean,5.0,11,Thoroughclean,Open · Closes 5 pm ,07749 596659,thoroughcleanup.co.uk,http://www.thoroughcleanup.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Best Cleaners LTD,5.0,39,Best Cleaners LTD,Open 24 hours,07352 003376,,,False,False
+eot_manchester,2026-12-02T12:23:47,AmKleen Cleaning Services Ltd,4.6,48,AmKleen Cleaning Services Ltd,Open · Closes 6 pm ,0161 768 2002,amkleen.co.uk,https://www.amkleen.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,D Deep cleaning Services ltd,4.7,91,D Deep cleaning Services ltd,Open 24 hours,07459 416262,ddeepcleaningservices.com,https://www.ddeepcleaningservices.com/,False,False
+eot_manchester,2026-12-02T12:23:47,Cleaniq Services,5.0,22,Cleaniq Services,Open · Closes 6 pm ,07846 726428,cleaniqservices.com,https://www.cleaniqservices.com/services,False,False
+eot_manchester,2026-12-02T12:23:47,White Regal Cleaning Services,4.8,31,White Regal Cleaning Services,Open · Closes 8 pm ,0161 399 1632,whiteregal.co.uk,http://www.whiteregal.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Ivory Cleaning Company,4.8,20,Ivory Cleaning Company,Open · Closes 10 pm ,0161 393 9247,ivorycleaning.co.uk,https://www.ivorycleaning.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,AJOL Cleaning Services Manchester,4.6,30,AJOL Cleaning Services Manchester,Open 24 hours,07493 253331,ajolcleaningservices.co.uk,http://www.ajolcleaningservices.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Serene Clean,4.8,86,Serene Clean,Open 24 hours,0161 706 0071,sereneclean4u.com,http://www.sereneclean4u.com/,False,False
+eot_manchester,2026-12-02T12:23:47,Platinum 5 Cleaning,4.5,75,House cleaning service,Open · Closes 10 pm ,0161 327 3859,platinum5cleaning.co.uk,http://www.platinum5cleaning.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Quest Clean Ltd,5.0,42,Quest Clean Ltd,Open · Closes 6 pm ,0161 394 0869,questclean.co.uk,https://www.questclean.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,TCG Cleaning Group,4.8,85,TCG Cleaning Group,Open · Closes 6 pm ,07547 211213,tcgcleaninggroup.com,https://www.tcgcleaninggroup.com/,False,False
+eot_manchester,2026-12-02T12:23:47,Olico Commercial Cleaning,5.0,448,Olico Commercial Cleaning,Open · Closes 7 pm ,0330 133 1094,olico.co.uk,http://www.olico.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,"""Lemon Breeze"" Ltd. Carpet & Upholstery cleaning Manchester and surrounding areas",5.0,537,Carpet cleaning service,Open 24 hours,07450 524034,lemon-breeze.co.uk,https://www.lemon-breeze.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Total Clean Manchester,4.3,6,Total Clean Manchester,Open now,0161 207 2013,totalclean.co.uk,https://www.totalclean.co.uk/manchester/,False,False
+eot_manchester,2026-12-02T12:23:47,Venia Cleaning Co,4.9,25,Venia Cleaning Co,Open 24 hours,0161 706 2428,veniacleaning.co.uk,https://veniacleaning.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Rosy Sparkles,5.0,18,Rosy Sparkles,Open · Closes 5 pm ,0161 399 2046,rosysparkles.co.uk,https://rosysparkles.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Manchester Contractors,4.3,34,Manchester Contractors,Open 24 hours,0330 122 2919,manchestercontractors.co.uk,http://www.manchestercontractors.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Spring Staffing Cleaning Services Ltd,4.9,182,Spring Staffing Cleaning Services Ltd,Open 24 hours,07493 756203,springstaffingcleaningservices.co.uk,https://springstaffingcleaningservices.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,WinVerse Limited,4.9,58,WinVerse Limited,Open 24 hours,0161 821 0317,winverse.co.uk,https://www.winverse.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Man & Machine,5.0,76,Carpet Cleaning Manchester,Open 24 hours,07774 502832,man-machine-cleaning.co.uk,https://man-machine-cleaning.co.uk/,False,True
+eot_manchester,2026-12-02T12:23:47,Exclusive Pro Cleaning,4.9,65,Exclusive Pro Cleaning,Open · Closes 8 pm ,0161 222 0076,exclusiveprocleaning.co.uk,https://exclusiveprocleaning.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Clean Genesis Limited,5.0,9,Clean Genesis Limited,Open · Closes 6 pm ,07810 239793,cleangenesis.co.uk,https://www.cleangenesis.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Facilities Support Cleaning Manchester,5.0,9,Facilities Support Cleaning Manchester,Open · Closes 7 pm ,07983 654122,facilitiessupportcleaning.com,https://facilitiessupportcleaning.com/,False,False
+eot_manchester,2026-12-02T12:23:47,Serious Clean Ltd,4.3,27,Serious Clean Ltd,Open · Closes 3 pm ,0161 327 0878,seriousclean.co.uk,https://seriousclean.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Clean Residents,5.0,26,Clean Residents,Open · Closes 5 pm ,0161 825 0053,cleanresidents.com,https://cleanresidents.com/,False,False
+eot_manchester,2026-12-02T12:23:47,TrueNest Cleaning Ltd,4.9,54,TrueNest Cleaning Ltd,Open 24 hours,0161 457 4607,truenestyh.com,https://www.truenestyh.com/cleaning-services-manchester,False,False
+eot_manchester,2026-12-02T12:23:47,Best Clean Direct,5.0,8,Best Clean Direct,Open · Closes 6 pm ,0161 732 7007,best-clean-direct.co.uk,http://www.best-clean-direct.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Welcome Cleaners,5.0,5,Welcome Cleaners,Open · Closes 5 pm ,07438 746722,welcomecleaners.co.uk,https://welcomecleaners.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Squeaky Pro Services,5.0,52,Squeaky Pro Services,Open · Closes 7 pm ,07990 309507,squeakyproservices.co.uk,https://www.squeakyproservices.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,My Manchester Cleaners,4.5,4,My Manchester Cleaners,Open 24 hours,0161 823 0304,mymanchestercleaners.co.uk,https://www.mymanchestercleaners.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Harrison Cleaning Specialists Ltd,4.9,19,Harrison Cleaning Specialists Ltd,Open · Closes 10 pm ,0161 740 1381,harrisoncleaning.co.uk,http://www.harrisoncleaning.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Clever Services Ltd,5.0,11,Clever Services Ltd,Open 24 hours,07902 473954,facebook.com,https://www.facebook.com/clevercleaningservices,False,False
+eot_manchester,2026-12-02T12:23:47,Morio Cleaners Manchester Ltd,4.8,6,Morio Cleaners Manchester Ltd,Open 24 hours,07380 736728,,,False,False
+eot_manchester,2026-12-02T12:23:47,IAH Services,5.0,6,IAH Services,Open 24 hours,07561 668108,iahservices.com,https://www.iahservices.com/,False,False
+eot_manchester,2026-12-02T12:23:47,Prestige Refresh,5.0,204,Prestige Refresh,Open 24 hours,0161 667 5252,prestigerefresh.co.uk,https://prestigerefresh.co.uk/carpet-cleaners/greater-manchester/manchester/,False,False
+eot_manchester,2026-12-02T12:23:47,Heros Carpet Clean manchester,4.7,12,Heros Carpet Clean manchester,Open · Closes 10 pm ,0161 410 9768,heroscarpetcleanmanchester.co.uk,https://www.heroscarpetcleanmanchester.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,3N Cleaners,5.0,13,House cleaning service,Open · Closes 5 pm ,07950 214659,3ncleaners.co.uk,https://www.3ncleaners.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,MSG Cleaners Manchester,4.8,30,MSG Cleaners Manchester,Open 24 hours,0333 054 0291,msgcleaners.co.uk,http://www.msgcleaners.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Fabulossa cleaning manchester,5.0,31,Fabulossa cleaning manchester,Open · Closes 5 pm ,07729 672142,fabulossa.co.uk,http://www.fabulossa.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Cloud Facilities Services Group,4.5,23,Cloud Facilities Services Group,Open · Closes 4 pm ,0161 974 5800,cloudfsg.com,https://cloudfsg.com/,False,False
+eot_manchester,2026-12-02T12:23:47,anyVision,5.0,40,anyVision,Open 24 hours,07424 974209,,,False,False
+eot_manchester,2026-12-02T12:23:47,Alpo Cleaning Solutions Ltd,4.4,12,Alpo Cleaning Solutions Ltd,Open · Closes 6 pm ,07519 930485,alpocleaning.com,http://alpocleaning.com/,False,False
+eot_manchester,2026-12-02T12:23:47,"The 3D Laundry & Dry Cleaning Services - Laundry Services Manchester, free pick up and 24-hour delivery.book online",4.7,53,Laundry service,Open · Closes 7 pm ,07553 960088,3dlaundry.co.uk,https://3dlaundry.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,iba global services ltd,4.7,31,iba global services ltd,Open · Closes 7 pm ,0161 258 2246,ibaglobalservices.co.uk,https://ibaglobalservices.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Keeping Manchester Clean,4.7,14,Keeping Manchester Clean,Open · Closes 6 pm ,0161 636 9210,keepingmanchesterclean.com,https://www.keepingmanchesterclean.com/,False,False
+eot_manchester,2026-12-02T12:23:47,Cleaning Please,4.9,7,Cleaning Please,Open 24 hours,0161 823 0157,cleaningplease.co.uk,https://cleaningplease.co.uk/,False,False
+eot_manchester,2026-12-02T12:23:47,Class A Cleaning Ltd,5.0,4,Class A Cleaning Ltd,Open 24 hours,0333 666 1984,classacleaning.co.uk,https://www.classacleaning.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Serene Clean,4.8,86,Serene Clean,Open 24 hours,0161 706 0071,sereneclean4u.com,http://www.sereneclean4u.com/,False,False
+eot_salford,2026-12-02T12:27:26,Solian Cleaning Limited,4.9,81,Solian Cleaning Limited,Open · Closes 8 pm ,0161 568 1221,soliancleaning.co.uk,https://soliancleaning.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,TrueNest Cleaning Ltd,4.9,54,TrueNest Cleaning Ltd,Open 24 hours,0161 457 4607,truenestyh.com,https://www.truenestyh.com/cleaning-services-manchester,False,False
+eot_salford,2026-12-02T12:27:26,Izzy Nest cleaning service,5.0,22,Izzy Nest cleaning service,Open · Closes 9 pm ,07388 582981,izzynestcleaning.com,https://izzynestcleaning.com/,False,False
+eot_salford,2026-12-02T12:27:26,Cleantracts Ltd,5.0,42,Cleantracts Ltd,Open 24 hours,07538 431003,cleantracts.com,https://cleantracts.com/,False,False
+eot_salford,2026-12-02T12:27:26,Cleaners With Pride,4.9,851,Cleaners With Pride,Open 24 hours,07840 017649,cleanerswithpride.co.uk,https://www.cleanerswithpride.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Manchester House Cleaning Services,4.9,205,Manchester House Cleaning Services,Open 24 hours,0161 676 2888,manchesterhousecleaningservices.co.uk,https://www.manchesterhousecleaningservices.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,FirstMaid Cleaners,4.3,188,FirstMaid Cleaners,Open · Closes 6 pm ,,firstmaid.co.uk,https://firstmaid.co.uk/,False,True
+eot_salford,2026-12-02T12:27:26,Cleaniq Services,5.0,22,Cleaniq Services,Open · Closes 6 pm ,07846 726428,cleaniqservices.com,https://www.cleaniqservices.com/services,False,False
+eot_salford,2026-12-02T12:27:26,The Professional Cleaning Co,4.8,68,The Professional Cleaning Co,Open · Closes 6 pm ,0161 307 3373,theprofessionalcleaningcompany.co.uk,https://www.theprofessionalcleaningcompany.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,WinVerse Limited,4.9,58,WinVerse Limited,Open 24 hours,0161 821 0317,winverse.co.uk,https://www.winverse.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Sheezen Cleaning,5.0,5,Sheezen Cleaning,Open · Closes 8 pm ,01204 773974,sheezencleaning.co.uk,https://www.sheezencleaning.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,NWA Cleaning Services,4.7,26,NWA Cleaning Services,Open · Closes 4 pm ,0161 917 2622,nwaclean.co.uk,https://www.nwaclean.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Express City Cleaning,4.7,202,Express City Cleaning,Open · Closes 5 pm ,0161 401 4006,expresscitycleaning.co.uk,http://www.expresscitycleaning.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Natalia Carpet Sheriff LTD,5.0,674,Natalia Carpet Sheriff LTD,Open · Closes 8 pm ,07825 581722,nataliacarpetsheriff.co.uk,https://www.nataliacarpetsheriff.co.uk/,False,True
+eot_salford,2026-12-02T12:27:26,IAH Services,5.0,6,IAH Services,Open 24 hours,07561 668108,iahservices.com,https://www.iahservices.com/,False,False
+eot_salford,2026-12-02T12:27:26,White Regal Cleaning Services,4.8,31,White Regal Cleaning Services,Open · Closes 8 pm ,0161 399 1632,whiteregal.co.uk,http://www.whiteregal.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,JPE Cleaning exterior and carpet cleaning,5.0,45,JPE Cleaning exterior and carpet cleaning,Open · Closes 5 pm ,07930 600766,,,False,False
+eot_salford,2026-12-02T12:27:26,The Pristine Dream,4.5,6,Cleaning Company Salford,Open · Closes 5 pm ,07443 733117,,,False,False
+eot_salford,2026-12-02T12:27:26,Complete Oven and Carpet Cleaning,5.0,272,Complete Oven and Carpet Cleaning,Open now,07715 992178,,,False,False
+eot_salford,2026-12-02T12:27:26,Boreb Cleaning,5.0,1,Boreb Cleaning,Open · Closes 6 pm ,07466 383466,borebcleaning.co.uk,https://www.borebcleaning.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,AmKleen Cleaning Services Ltd,4.6,48,AmKleen Cleaning Services Ltd,Open · Closes 6 pm ,0161 768 2002,amkleen.co.uk,https://www.amkleen.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Vclear Ltd,5.0,28,Vclear Ltd,Open · Closes 5 pm ,0161 660 5871,vclear.co.uk,https://www.vclear.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Renzo Cleaners Ltd,5.0,1,Renzo Cleaners Ltd,Open · Closes 10 pm ,07593 799323,renzocleaners.co.uk,https://www.renzocleaners.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Maid 4 U LTD,4.1,18,House cleaning service,Open · Closes 5:30 pm ,0161 708 8440,maid4u.co,http://www.maid4u.co/,False,False
+eot_salford,2026-12-02T12:27:26,TeamOne Solutions LtD,5.0,4,TeamOne Solutions LtD,Open · Closes 5 pm ,0161 520 1610,teamonesolutions.uk,https://teamonesolutions.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Cleaning Please,4.9,7,Cleaning Please,Open 24 hours,0161 823 0157,cleaningplease.co.uk,https://cleaningplease.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Luminare Services,4.9,28,Luminare Services,Open · Closes 7 pm ,0161 524 8139,luminareservices.com,https://www.luminareservices.com/,False,False
+eot_salford,2026-12-02T12:27:26,Isla Rose cleaning services LTD,4.6,40,Isla Rose cleaning services LTD,Open · Closes 8 pm ,07880 877259,rafikicleaningservices.co.uk,http://rafikicleaningservices.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Tonymay Cleaning Services,5.0,8,Tonymay Cleaning Services,Open · Closes 7 pm ,07706 698917,tony-may.co.uk,https://tony-may.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Clear & Ready Property Services,,0,Clear & Ready Property Services,Open · Closes 5 pm ,07471 050003,clearready.co.uk,https://clearready.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Prime Clean Solutions,5.0,31,Prime Clean Solutions,Open · Closes 5 pm ,0161 312 7505,primecleansolutions.co.uk,https://primecleansolutions.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,anyVision,5.0,40,anyVision,Open 24 hours,07424 974209,,,False,False
+eot_salford,2026-12-02T12:27:26,MT cleaning services Manchester,5.0,1,MT cleaning services Manchester,,07831 982267,site-jadyxaym8.godaddysites.com,https://site-jadyxaym8.godaddysites.com/,False,False
+eot_salford,2026-12-02T12:27:26,Man & Machine,5.0,76,Carpet Cleaning Manchester,Open 24 hours,07774 502832,man-machine-cleaning.co.uk,https://man-machine-cleaning.co.uk/,False,True
+eot_salford,2026-12-02T12:27:26,Alpo Cleaning Solutions Ltd,4.4,12,Alpo Cleaning Solutions Ltd,Open · Closes 6 pm ,07519 930485,alpocleaning.com,http://alpocleaning.com/,False,False
+eot_salford,2026-12-02T12:27:26,Kinderlee Cleaning,5.0,110,Sponsored,Open 24 hours,0161 438 6021,,,True,False
+eot_salford,2026-12-02T12:27:26,Pradus Ltd,5.0,6,Pradus Ltd,Open · Closes 5 pm ,0161 272 9422,pradus.co.uk,https://pradus.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Jigsaw Facilities Ltd,4.7,13,Jigsaw Facilities Ltd,Open · Closes 5:30 pm ,0161 696 8159,jigsawfacilities.co.uk,https://www.jigsawfacilities.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Keeping Manchester Clean,4.7,14,Keeping Manchester Clean,Open · Closes 6 pm ,0161 636 9210,keepingmanchesterclean.com,https://www.keepingmanchesterclean.com/,False,False
+eot_salford,2026-12-02T12:27:26,Well Done Mama End Of Tenancy Specialist,5.0,6,Well Done Mama End Of Tenancy Specialist,Open · Closes 6 pm ,07415 742426,welldonemama.co.uk,https://welldonemama.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Attentive Cleaners,5.0,2,Attentive Cleaners,Open · Closes 10:30 pm ,07474 533506,,,False,False
+eot_salford,2026-12-02T12:27:26,The Nation's Cleaner,,0,No reviews,Open 24 hours,07508 512284,,,False,False
+eot_salford,2026-12-02T12:27:26,KK Supreme Cleaning and Events,5.0,10,KK Supreme Cleaning and Events,Open · Closes 10 pm ,07578 573864,kandksupremecleaning.com,https://kandksupremecleaning.com/,False,False
+eot_salford,2026-12-02T12:27:26,Stain Busters Carpet Cleaners,5.0,1,Stain Busters Carpet Cleaners,Open · Closes 5:30 pm ,07765 314080,stainbustersnw.co.uk,http://www.stainbustersnw.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,1st Call Cleaning Agency,5.0,6,House cleaning service,Open · Closes 6 pm ,0161 223 8088,1stcallbusinessservices.co.uk,https://www.1stcallbusinessservices.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Professional cleaning services in Manchester,3.8,4,Professional cleaning services in Manchester,Open · Closes 9:30 pm ,07368 380760,kenzocleaningservices.co.uk,https://kenzocleaningservices.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Heros Carpet Clean manchester,4.7,12,Heros Carpet Clean manchester,Open · Closes 10 pm ,0161 410 9768,heroscarpetcleanmanchester.co.uk,https://www.heroscarpetcleanmanchester.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Barlow's Vacuum Cleaner Repairs & Spares,4.9,585,Vacuum cleaner repair shop,Open · Closes 5:30 pm ,0161 792 4118,vacrepairsmanchester.co.uk,http://www.vacrepairsmanchester.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Cleaning Ventures,5.0,4,Cleaning Ventures,Open · Closes 11 pm ,0161 222 9474,cleaningventures.co.uk,http://www.cleaningventures.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Bright & Beautiful Manchester,4.7,43,Bright & Beautiful Manchester,Open · Closes 5:30 pm ,07365 327701,brightandbeautifulhome.com,https://www.brightandbeautifulhome.com/locations/manchester/,False,False
+eot_salford,2026-12-02T12:27:26,Murad's Group Ltd,5.0,270,Removals company,Open · Closes 10 pm ,07402 966998,muradsgroup.co.uk,https://www.muradsgroup.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Manchester End of Tenancy Cleaning,,0,Manchester End of Tenancy Cleaning,Open · Closes 5 pm ,0161 710 0911,endoftenancycleaningmanchester.com,https://www.endoftenancycleaningmanchester.com/,False,False
+eot_salford,2026-12-02T12:27:26,Salford Carpet Cleaning,,0,Salford Carpet Cleaning,Open 24 hours,0161 509 5998,,,False,False
+eot_salford,2026-12-02T12:27:26,Steam Pro Max - Carpet & Upholstery Deep Clean,5.0,442,Steam Pro Max - Carpet & Upholstery Deep Clean,Open · Closes 11:45 pm ,07384 585636,steampromax.co.uk,http://steampromax.co.uk/,False,False
+eot_salford,2026-12-02T12:27:26,Super Carpet Cleaner,4.8,19,Super Carpet Cleaner,Open · Closes 10 pm ,0161 410 0815,supercarpetcleaner.co.uk,https://www.supercarpetcleaner.co.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,SalfordEPC,5.0,45,Sponsored,Open · Closes 5 pm ,07438 107470,,,True,False
+epc_manchester,2026-12-02T12:25:26,Manchester EPC,4.9,171,Manchester EPC,Open · Closes 8 pm ,07872 314115,manchesterepc.com,https://manchesterepc.com/,False,False
+epc_manchester,2026-12-02T12:25:26,EPC Manchester Limited,5.0,60,EPC Manchester Limited,Open · Closes 8 pm ,07869 746355,epcmanchester.uk,https://www.epcmanchester.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,EPC For You Manchester,5.0,1,EPC For You Manchester,Open · Closes 5:30 pm ,0161 501 5103,epcforyou.co.uk,https://www.epcforyou.co.uk/location/epc-manchester/,False,False
+epc_manchester,2026-12-02T12:25:26,RW EPC Manchester,5.0,33,RW EPC Manchester,Open · Closes 5 pm ,07541 140873,rwepc.co.uk,http://www.rwepc.co.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,Green-R EPC,5.0,10,Green-R EPC,Open · Closes 8 pm ,0800 056 3123,green-r.co.uk,http://www.green-r.co.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,Just EPC - Domestic and Commercial EPC Assessors,3.4,28,Just EPC - Domestic and Commercial EPC Assessors,Open · Closes 5 pm ,0800 566 8001,justepc.co.uk,http://www.justepc.co.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,Cheshire EPC,5.0,73,Cheshire EPC,Open · Closes 6 pm ,07946 409132,cheshireepc.com,http://www.cheshireepc.com/,False,False
+epc_manchester,2026-12-02T12:25:26,Manchester EPC Services - Energy Performance Certficate,,0,Manchester EPC Services - Energy Performance Certficate,Open · Closes 8 pm ,07576 622347,,,False,False
+epc_manchester,2026-12-02T12:25:26,EPC NATIONAL,5.0,199,EPC NATIONAL,Open · Closes 5:30 pm ,0330 088 1141,epcnational.co.uk,https://www.epcnational.co.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,Commercial EPC,,0,Commercial EPC,Open · Closes 5 pm ,07872 314115,commercialepc.co.uk,https://commercialepc.co.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,Greater Manchester EPC,5.0,24,Greater Manchester EPC,,07875 753571,greatermanchesterepc.co.uk,https://greatermanchesterepc.co.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,Manchaster EPC Services,4.9,19,Manchaster EPC Services,Open · Closes 6 pm ,07394 120107,manchesterepcservices.co.uk,https://manchesterepcservices.co.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,Tameside EPC,5.0,48,Tameside EPC,Open · Closes 8 pm ,07386 452881,tamesideepc.co.uk,https://www.tamesideepc.co.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,Online EPC Course,,0,Online EPC Course,Open · Closes 9 pm ,0161 327 3816,online-epc-course.co.uk,http://www.online-epc-course.co.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,Energy National(SAP EPC),5.0,7,Property Surveyor,Open · Closes 9 pm ,01706 632700,energy-national.co.uk,https://www.energy-national.co.uk/sap-epc/,False,False
+epc_manchester,2026-12-02T12:25:26,Manchester EPC NW,5.0,6,Manchester EPC NW,Open · Closes 7 pm ,07957 926910,easygreeneco.co.uk,https://easygreeneco.co.uk/,False,False
+epc_manchester,2026-12-02T12:25:26,EPC Today,1.0,2,EPC Today,,07594 351050,epctoday.net,https://epctoday.net/contact-us.html,False,False
+epc_manchester,2026-12-02T12:25:26,Manchester Energy Assessors,5.0,1,Manchester Energy Assessors,Open · Closes 8 pm ,07530 940877,,,False,False
+epc_manchester,2026-12-02T12:25:26,NJC Energy Solar Installers Ltd,3.0,2,NJC Energy Solar Installers Ltd,Open now,0808 135 1349,solar-uk.uk,https://solar-uk.uk/,False,False
+flatpack_manchester,2026-12-02T12:24:04,Flat Pack Assembly Manchester,4.8,22,Flat Pack Assembly Manchester,Open 24 hours,0161 883 0772,flatpackassemblymanchester.co.uk,http://www.flatpackassemblymanchester.co.uk/,False,False
+flatpack_manchester,2026-12-02T12:24:04,"Flat Pack furniture Assembly (Manchester, Stockport, Tameside)",5.0,27,Custom home builder,Open 24 hours,0161 883 0302,manchesterhandyman.co.uk,http://www.manchesterhandyman.co.uk/,False,False
+flatpack_manchester,2026-12-02T12:24:04,Flatpack Assembly Man,4.8,49,Flatpack Assembly Man,Open 24 hours,07587 882548,,,False,False
+flatpack_manchester,2026-12-02T12:24:04,Manchester Furniture Assembly,5.0,2,Manchester Furniture Assembly,Open 24 hours,07405 928433,,,False,False
+flatpack_manchester,2026-12-02T12:24:04,Flatpack guy,4.8,22,Flatpack guy,Open 24 hours,07366 606813,facebook.com,https://www.facebook.com/share/18VDDS55ZF/,False,False
+flatpack_manchester,2026-12-02T12:24:04,Flat Pack Attack Manchester Ltd,,0,Flat Pack Attack Manchester Ltd,,07466 666585,,,False,False
+flatpack_manchester2,2026-12-02T12:27:03,Flat Pack Assembly Manchester,4.8,22,Flat Pack Assembly Manchester,Open 24 hours,0161 883 0772,flatpackassemblymanchester.co.uk,http://www.flatpackassemblymanchester.co.uk/,False,False
+flatpack_manchester2,2026-12-02T12:27:03,"Flat Pack furniture Assembly (Manchester, Stockport, Tameside)",5.0,27,Custom home builder,Open 24 hours,0161 883 0302,manchesterhandyman.co.uk,http://www.manchesterhandyman.co.uk/,False,False
+flatpack_manchester2,2026-12-02T12:27:03,Flatpack Assembly Man,4.8,49,Flatpack Assembly Man,Open 24 hours,07587 882548,,,False,False
+flatpack_manchester2,2026-12-02T12:27:03,Flat Pack Attack Manchester Ltd,,0,Flat Pack Attack Manchester Ltd,,07466 666585,,,False,False
+flatpack_manchester2,2026-12-02T12:27:03,Flatpack guy,4.8,22,Flatpack guy,Open 24 hours,07366 606813,facebook.com,https://www.facebook.com/share/18VDDS55ZF/,False,False
+handyman_manchester,2026-12-02T12:24:10,The Handyman Company Manchester.,5.0,265,,Open 24 hours,07377 434555,getthehandyman.com,http://www.getthehandyman.com/,False,False
+handyman_manchester,2026-12-02T12:24:10,FODIY Solutions – Home Installations Manchester,5.0,3,Open,Open · Closes 7 pm ,07448 175790,wa.link,http://wa.link/vgm933,False,False
+handyman_manchester,2026-12-02T12:24:10,Handyman Manchester,4.9,117,Handyman Manchester,Open 24 hours,0161 883 2504,handyman-manchester.net,http://www.handyman-manchester.net/,False,False
+handyman_manchester,2026-12-02T12:24:10,Handyman Manchester,4.9,57,Handyman Manchester,Open 24 hours,0161 883 0774,handymanmanchester.co.uk,http://www.handymanmanchester.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,peteSTAR,5.0,83,peteSTAR,Open · Closes 6 pm ,07958 121474,petestarltd.co.uk,http://www.petestarltd.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Greater Manchester Handyman Same Day Service,4.6,31,Greater Manchester Handyman Same Day Service,Open 24 hours,07455 980570,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Mirza The Handyman MCR,5.0,5,Mirza The Handyman MCR,Open · Closes 10 pm ,07804 530190,mirzathehandyman.com,http://mirzathehandyman.com/,False,False
+handyman_manchester,2026-12-02T12:24:10,Ferro Handyman & Home Installation Specialist,4.8,5,Ferro Handyman & Home Installation Specialist,Open · Closes 9 pm ,07846 758455,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Abz handyman LTD,4.3,6,Abz handyman LTD,Open · Closes 8 pm ,07507 387052,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Jon Central Manchester Handyman (Same Day),4.8,22,,Open 24 hours,07867 958810,manchesterhandymanservice.great-site.net,https://manchesterhandymanservice.great-site.net/,False,False
+handyman_manchester,2026-12-02T12:24:10,Summit Fix Handyman,5.0,14,Summit Fix Handyman,Open 24 hours,07799 958658,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Thomas Andrew Musgrove - Handyman,5.0,8,Thomas Andrew Musgrove - Handyman,Open · Closes 4:30 pm ,07961 099410,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Manchesters handyman team,4.7,28,Manchesters handyman team,Open · Closes 6 pm ,07957 966298,manchestershandymanteam.co.uk,http://manchestershandymanteam.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,City Centre Maintenance CCM,4.8,26,City Centre Maintenance CCM,Open · Closes 4 pm ,0161 283 3352,citycentremaintenancemcr.co.uk,https://citycentremaintenancemcr.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Handyman Manchester Home Repairs,5.0,15,Handyman Manchester Home Repairs,Open 24 hours,07495 469243,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Handyman Yanchi HomeWorks,4.8,6,Handyman Yanchi HomeWorks,Open 24 hours,07851 307137,yanchihomeworks.co.uk,https://yanchihomeworks.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Didsbury Fix and Fit Handymen,4.7,14,Didsbury Fix and Fit Handymen,Open · Closes 4 pm ,07873 870580,,,False,False
+handyman_manchester,2026-12-02T12:24:10,HHW Handyman,5.0,5,HHW Handyman,Open · Closes 5 pm ,07771 714515,homehandyworks.co.uk,http://www.homehandyworks.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,FIXAL,5.0,30,FIXAL,Open · Closes 8 pm ,07878 761503,getfixal.co.uk,http://www.getfixal.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,The handyman manchester,5.0,18,The handyman manchester,Open 24 hours,07735 508919,,,False,False
+handyman_manchester,2026-12-02T12:24:10,The Mancunian Handyman,5.0,42,The Mancunian Handyman,Open · Closes 7 pm ,07895 323075,themancunianhandyman.co.uk,https://themancunianhandyman.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Alpeng Handyman Services,5.0,9,Alpeng Handyman Services,Open · Closes 7:30 pm ,07825 950761,alpeng.co.uk,https://alpeng.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Denton Handyman and Construction,3.7,9,Denton Handyman and Construction,Open · Closes 11 pm ,0161 696 0940,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Ibrahim handyman,5.0,5,Ibrahim handyman,Open · Closes 7 pm ,07861 265144,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Manchester Handyman Services,3.9,8,Manchester Handyman Services,Open 24 hours,07380 206623,manchesterhandymanservices.co.uk,http://manchesterhandymanservices.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,AAA handyman services,4.8,20,AAA handyman services,Open · Closes 9 pm ,07788 717279,ww.aaahandymanservices.uk,http://ww.aaahandymanservices.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Manchester handyman,5.0,1,Manchester handyman,Open · Closes 8 pm ,07464 255307,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Allsortedhandyman,5.0,2,Allsortedhandyman,Open 24 hours,07445 728945,,,False,False
+handyman_manchester,2026-12-02T12:24:10,ARM Builds,5.0,126,ARM Builds,Open 24 hours,07915 052482,armbuilds.co.uk,https://www.armbuilds.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Lina Property Solutions,5.0,14,Lina Property Solutions,Open · Closes 5 pm ,020 8050 8820,linapropertysolutions.co.uk,https://linapropertysolutions.co.uk/,False,True
+handyman_manchester,2026-12-02T12:24:10,HANDYMAN PRO LTD,,0,HANDYMAN PRO LTD,Open 24 hours,07450 085696,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Handyman Oldham Manchester bury Bolton Rochdale free quote,4.8,23,Handyman Oldham Manchester bury Bolton Rochdale free quote,Open · Closes 11 pm ,07918 444848,,,False,False
+handyman_manchester,2026-12-02T12:24:10,House of Dreams Manchester,5.0,78,House of Dreams Manchester,Open · Closes 7:30 pm ,07310 241431,hofdreams.co.uk,https://hofdreams.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Martin the Handyman,4.2,5,Martin the Handyman,Open 24 hours,07974 130914,awmaintenance.co.uk,http://www.awmaintenance.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,ALL-IN-ONE HOME SERVICES KT LTD,5.0,32,ALL-IN-ONE HOME SERVICES KT LTD,Open · Closes 6 pm ,07395 382469,allinonehomeservicesktltd.netlify.app,https://allinonehomeservicesktltd.netlify.app/,False,False
+handyman_manchester,2026-12-02T12:24:10,PJ Boyle Handyman Services,5.0,14,PJ Boyle Handyman Services,Open · Closes 4 pm ,07973 710645,pjboyle.co.uk,https://www.pjboyle.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Manchester Care & Repair,4.7,14,Manchester Care & Repair,Open · Closes 4 pm ,0161 872 5500,careandrepair-manchester.org.uk,https://www.careandrepair-manchester.org.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Manchester Contractors,4.3,34,Manchester Contractors,Open 24 hours,0330 122 2919,manchestercontractors.co.uk,http://www.manchestercontractors.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,CKC Gardening & Handyman Services,,0,CKC Gardening & Handyman Services,Open · Closes 2 pm ,07907 334120,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Heatons Handyman - Home Improvement Contractors,4.9,102,Heatons Handyman - Home Improvement Contractors,Open · Closes 5 pm ,07441 356128,hiclimited.co.uk,https://hiclimited.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,M20 Handyman Solutions.,1.0,2,Contractor,Open · Closes 8:30 pm ,0161 738 1626,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Cheshire & Manchester Handyman & Removals,5.0,24,Cheshire & Manchester Handyman & Removals,Open 24 hours,07947 017887,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Shelby Home Services,5.0,3,Shelby Home Services,Open · Closes 7 pm ,07782 545405,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Perfect Home Repair Shop,,0,Perfect Home Repair Shop,,,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Flat Pack Assembly Manchester,4.8,22,Flat Pack Assembly Manchester,Open 24 hours,0161 883 0772,flatpackassemblymanchester.co.uk,http://www.flatpackassemblymanchester.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Dsl Handyman Services,,0,Dsl Handyman Services,Open now,07973 614457,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Matthew Osborn Handyman Services,5.0,12,Matthew Osborn Handyman Services,Open · Closes 5 pm ,07786 514746,,,False,False
+handyman_manchester,2026-12-02T12:24:10,RD Property Services MCR,5.0,5,RD Property Services MCR,Open · Closes 6 pm ,07364 268883,rdpropertyservicesmcr.co.uk,https://rdpropertyservicesmcr.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Major Maker - Salford Handyman,5.0,42,Major Maker - Salford Handyman,,07944 490066,quickbooking.majormaker.org,https://quickbooking.majormaker.org/,False,False
+handyman_manchester,2026-12-02T12:24:10,Mr Fix Manchester,,0,Mr Fix Manchester,Open · Closes 8 pm ,07473 187702,mrfixmanchester.org,https://www.mrfixmanchester.org/,False,False
+handyman_manchester,2026-12-02T12:24:10,H&S Electrical and Plumbing,5.0,1,H&S Electrical and Plumbing,Open 24 hours,07429 664604,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Trafford Park Handyman And Remodeling,5.0,3,Trafford Park Handyman And Remodeling,Open · Closes 5 pm ,01625 800353,,,False,False
+handyman_manchester,2026-12-02T12:24:10,Manchester Green Glow,5.0,22,Manchester Green Glow,Open · Closes 7:30 pm ,07947 329197,manchestergreenglow.co.uk,https://manchestergreenglow.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,Larry Stanleys LTD,4.5,2,Larry Stanleys LTD,Open 24 hours,0161 452 2850,,,False,False
+handyman_manchester,2026-12-02T12:24:10,My man and Van Manchester/Vmove Removals,5.0,145,,Open 24 hours,07429 312833,mymanandvanmanchester.co.uk,http://mymanandvanmanchester.co.uk/,False,False
+handyman_manchester,2026-12-02T12:24:10,The Handy Manc,5.0,33,The Handy Manc,Open · Closes 5 pm ,07551 957966,thehandymanc.co.uk,https://thehandymanc.co.uk/,False,False
+inventory_manchester,2026-12-02T12:25:20,Real Time Inventory Clerks,,0,Real Time Inventory Clerks,Open · Closes 5:30 pm ,07553 491767,realtimeinventoryclerks.co.uk,http://www.realtimeinventoryclerks.co.uk/,False,False
+inventory_manchester,2026-12-02T12:25:20,MANCHESTER INVENTORY SERVICES,,0,MANCHESTER INVENTORY SERVICES,Open 24 hours,,,,False,False
+inventory_manchester,2026-12-02T12:25:20,RDpropertyinventory.co.uk,,0,No reviews,Open · Closes 6 am Thu ,0161 388 5564,,,False,False
+inventory_manchester2,2026-12-02T12:27:09,Real Time Inventory Clerks,,0,Real Time Inventory Clerks,Open · Closes 5:30 pm ,07553 491767,realtimeinventoryclerks.co.uk,http://www.realtimeinventoryclerks.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,MANCHESTER INVENTORY SERVICES,,0,MANCHESTER INVENTORY SERVICES,Open 24 hours,,,,False,False
+inventory_manchester2,2026-12-02T12:27:09,Property Inventory Bolton,5.0,9,Property Inventory Bolton,Open · Closes 5 pm ,01204 263038,propertyinventorybolton.co.uk,http://www.propertyinventorybolton.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Northern Group,4.7,575,Northern Group,Open · Closes 5:30 pm ,0161 974 3232,northerngroup.co.uk,http://www.northerngroup.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Inventory Northwest,,0,Inventory Northwest,Open · Closes 5 pm ,07598 892680,,,False,False
+inventory_manchester2,2026-12-02T12:27:09,Nexis Property,4.3,413,Nexis Property,Open · Closes 5 pm ,0161 839 1680,nexisproperty.com,https://www.nexisproperty.com/,False,False
+inventory_manchester2,2026-12-02T12:27:09,RDpropertyinventory.co.uk,,0,No reviews,Open · Closes 6 am Thu ,0161 388 5564,,,False,False
+inventory_manchester2,2026-12-02T12:27:09,CERT,4.8,129,CERT,Open · Closes 5:30 pm ,0161 806 0015,certproperty.co.uk,http://certproperty.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Property Solutions Manchester,4.1,146,Property Solutions Manchester,Open · Closes 5 pm ,0161 492 0495,propertysolutionsgb.co.uk,http://www.propertysolutionsgb.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Mobile Inventory Services Limited (miServices),3.9,54,Property management company,Open · Closes 5 pm ,0345 680 7976,mobileinventoryservices.co.uk,http://www.mobileinventoryservices.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Property Pickles,5.0,11,Property Pickles,Open · Closes 6 pm ,07957 000026,,,False,False
+inventory_manchester2,2026-12-02T12:27:09,Property Purchased Fast,1.2,18,Property Purchased Fast,Open now,0161 850 6055,propertypurchasedfast.com,http://propertypurchasedfast.com/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Prime Residential,4.6,174,Prime Residential,Open · Closes 5:30 pm ,0161 457 4100,primeresidentialpm.com,https://www.primeresidentialpm.com/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Rent For Me Ltd.,5.0,9,Property management company,Open · Closes 4 pm ,0161 444 3923,rentforme.co.uk,http://www.rentforme.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,myhouse Agents,4.6,32,myhouse Agents,Open · Closes 5 pm ,0161 713 2688,myhouseagents.co.uk,http://www.myhouseagents.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Independent Inventory Services,1.0,3,Independent Inventory Services,Open now,07548 224255,iisinventories.co.uk,http://iisinventories.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Karsons Lettings,4.7,73,Karsons Lettings,Open · Closes 5 pm ,0161 292 1136,karsonslettings.com,http://www.karsonslettings.com/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Daley Property Inventory Services,4.3,56,Daley Property Inventory Services,Open · Closes 8 pm ,020 8016 2986,propertyinventory.org.uk,http://propertyinventory.org.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Philip James Manchester,4.0,1621,Philip James Manchester,Open · Closes 5:30 pm ,0161 828 8200,philipjames.co.uk,http://www.philipjames.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Willkates Property Group,4.9,251,Willkates Property Group,Open · Closes 6 pm ,0161 823 4366,willkates.co.uk,http://www.willkates.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Property Inventories,4.8,18,Property Inventories,Open · Closes 6 pm ,020 7812 0490,propertyinventories.com,http://www.propertyinventories.com/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Stoneworth Property Group,4.8,52,Stoneworth Property Group,Open · Closes 6 pm ,0800 912 4244,stoneworthpg.co.uk,http://stoneworthpg.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Granite Lettings & Property Management,4.0,156,Manchester Estate Agents,Open · Closes 6 pm ,0161 236 6088,granitelettings.com,http://granitelettings.com/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Retail Property Investments Ltd,,0,Retail Property Investments Ltd,,0161 832 5656,rpiproperty.co.uk,http://www.rpiproperty.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,NRLA - National Residential Landlords Association,4.8,520,NRLA - National Residential Landlords Association,Open · Closes 5 pm ,0161 962 0010,nrla.org.uk,http://www.nrla.org.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Railton-Meeks,4.5,120,Railton-Meeks,Open · Closes 4 pm ,07718 423937,railtonmeeks.co.uk,https://www.railtonmeeks.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Property & Inventory Services Ltd,5.0,16,Property & Inventory Services Ltd,Open · Closes 6 pm ,020 7101 3826,,,False,False
+inventory_manchester2,2026-12-02T12:27:09,Jupiter Properties (Manchester) Limited,2.8,105,Estate Agent,Open · Closes 5:30 pm ,0161 425 8893,jupiter-properties.co.uk,https://jupiter-properties.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,"The #1 Property Inventory Services Company, Inventory Clerk",,0,No reviews,Open · Closes 6 pm ,07577 299558,trustinventory.co.uk,https://trustinventory.co.uk/property-inventory-services-exeter/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Propview,4.8,30,Propview,Open · Closes 5 pm ,0161 883 3530,,,False,False
+inventory_manchester2,2026-12-02T12:27:09,Edward Carter Properties - Manchester Letting Agents,5.0,76,Property Management,Open · Closes 8 pm ,0161 401 1234,edward-carter.co.uk,http://www.edward-carter.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,No Letting Go Manchester,4.6,17,No Letting Go Manchester,Open · Closes 5 pm ,07881 363254,nolettinggo.co.uk,https://www.nolettinggo.co.uk/manchester,False,False
+inventory_manchester2,2026-12-02T12:27:09,Thornley Groves Estate & Letting Agents - Manchester Southern Gateway,3.2,852,Thornley Groves Estate & Letting Agents - Manchester Southern Gateway,Open · Closes 5:30 pm ,0161 506 0225,thornleygroves.co.uk,https://www.thornleygroves.co.uk/branch-finder/manchester-southern-gateway-estate-agents-letting-agents/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Stevenson Whyte Estate Agents Manchester,4.5,152,Stevenson Whyte Estate Agents Manchester,Open · Closes 5:30 pm ,0161 832 5060,stevensonwhyte.co.uk,http://www.stevensonwhyte.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,South MCR Lettings Ltd,4.9,52,South MCR Lettings Ltd,Open · Closes 7 pm ,0161 283 6113,south-mcr-lettings.co.uk,http://south-mcr-lettings.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Rent Our Pad,5.0,11,Rent Our Pad,Open · Closes 5 pm ,0161 307 6619,rentourpad.co.uk,http://www.rentourpad.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Inventory One,4.8,77,Inventory One,Open · Closes 6 pm ,020 7515 7306,inventory.one,https://inventory.one/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Assist2Market - Energy Performance Certificates Stockport,,0,No reviews,Open · Closes 7 pm ,07399 456259,assist2market.co.uk,https://assist2market.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Make Ur Move Limited,3.8,46,Make Ur Move Limited,Open · Closes 4 pm ,0333 800 0210,makeurmove.co.uk,https://www.makeurmove.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,urbanbubble,3.8,1152,urbanbubble,Open · Closes 5 pm ,0161 236 3344,urbanbubble.co.uk,http://www.urbanbubble.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Reeds Rains Estate Agents Manchester,4.5,762,Reeds Rains Estate Agents Manchester,Open · Closes 5:30 pm ,0161 236 9088,reedsrains.co.uk,https://www.reedsrains.co.uk/estate-agent/manchester,False,False
+inventory_manchester2,2026-12-02T12:27:09,Cousins Estate Agents,4.6,198,Cousins Estate Agents,Open · Closes 5 pm ,0161 681 2371,cousins.co.uk,http://www.cousins.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Savills Manchester Booth Street,4.8,584,Savills Manchester Booth Street,Open · Closes 5:30 pm ,0161 236 8644,savills.co.uk,https://www.savills.co.uk/estate-agents/savills-manchester.aspx,False,False
+inventory_manchester2,2026-12-02T12:27:09,Pips Property Group,5.0,1,Pips Property Group,Open · Closes 5 pm ,07533 149055,pipsproperty.com,https://www.pipsproperty.com/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Hifi Removals Manchester,5.0,311,Hifi Removals Manchester,Open · Closes 9 pm ,07574 782189,hifiremovalservice.co.uk,https://www.hifiremovalservice.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Property Management,2.7,42,Property Management,Open · Closes 5 pm,,,,False,False
+inventory_manchester2,2026-12-02T12:27:09,Normie. Estate Agents,4.8,426,Estate agent,Open · Closes 5:30 pm ,0161 773 7715,normie.co.uk,https://www.normie.co.uk/,False,False
+inventory_manchester2,2026-12-02T12:27:09,Thornley Groves Estate & Letting Agents - Manchester Vimto Gardens,3.6,423,Thornley Groves Estate & Letting Agents - Manchester Vimto Gardens,Open · Closes 5 pm ,0161 506 1502,thornleygroves.co.uk,https://www.thornleygroves.co.uk/branch-finder/manchester-vimto-gardens-letting-agents/,False,False
+mediawall_manchester,2026-12-02T12:47:21,Task Developments Limited,4.8,19,Sponsored,Open · Closes 5:30 pm ,0161 929 9900,,,True,False
+mediawall_manchester,2026-12-02T12:47:21,Sharps Fitted Furniture Wilmslow and Manchester,4.1,56,Sponsored,Open · Closes 5:30 pm ,01625 522971,,,True,False
+mediawall_manchester,2026-12-02T12:47:21,HomeComforts Media Wall Installations Manchester,4.7,55,HomeComforts Media Wall Installations Manchester,Open 24 hours,07581 731271,mediawallsmanchester.uk,https://mediawallsmanchester.uk/,False,False
+mediawall_manchester,2026-12-02T12:47:21,LB Electrical & Media Walls,5.0,10,LB Electrical & Media Walls,Open · Closes 6 pm ,07549 998797,lb-electricalmediawalls.co.uk,https://lb-electricalmediawalls.co.uk/,False,False
+mediawall_manchester,2026-12-02T12:47:21,Media Wall & Panelling by Mountvision,5.0,38,Media Wall & Panelling by Mountvision,Open · Closes 6 pm ,07761 533637,mountvision.co.uk,https://www.mountvision.co.uk/,False,False
+mediawall_manchester,2026-12-02T12:47:21,MVP Media Walls,4.5,276,MVP Media Walls,Open · Closes 7 pm ,0161 917 4327,mvpmediawalls.com,http://www.mvpmediawalls.com/,False,False
+mediawall_manchester,2026-12-02T12:47:21,Media wall Experts,5.0,33,Media wall Experts,Open · Closes 6 pm ,07459 783173,mediawallexperts.com,https://mediawallexperts.com/,False,False
+mediawall_manchester,2026-12-02T12:47:21,Media Walls Manchester,5.0,6,Media Walls Manchester,Open 24 hours,0161 641 9610,media-walls-manchester.co.uk,https://media-walls-manchester.co.uk/,False,False
+mediawall_manchester,2026-12-02T12:47:21,Monarch House,1.0,1,Monarch House,,07840 105164,,,False,False
+mediawall_manchester,2026-12-02T12:47:21,MD Media Fire walls,,0,MD Media Fire walls,Open now,07542 513648,,,False,False
+mediawall_manchester,2026-12-02T12:47:21,Nexus Media Walls,5.0,7,Nexus Media Walls,Open 24 hours,07831 404950,,,False,False
+mediawall_manchester,2026-12-02T12:47:21,JM Interiors LTD,5.0,13,JM Interiors LTD,Open · Closes 6 pm ,07594 828412,,,False,False
+mediawall_manchester,2026-12-02T12:47:21,Mediawallmakers,,0,Mediawallmakers,Open · Closes 8 pm ,07530 370080,mediawallmakers.co.uk,http://www.mediawallmakers.co.uk/,False,False
+mediawall_manchester,2026-12-02T12:47:21,inHome Tech,4.9,154,inHome Tech,Open · Closes 5 pm ,0161 710 2055,inhometech.co.uk,https://inhometech.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Mould Removal Manchester,5.0,42,Mould Removal Manchester,Open 24 hours,0161 393 2970,mouldservicesmanchester.co.uk,http://www.mouldservicesmanchester.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,JV Restoration Services Ltd,5.0,1,JV Restoration Services Ltd,Open · Closes 5 pm ,07707 138311,jvrestorationservices.co.uk,http://jvrestorationservices.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Damp Solutions UK - Manchester,5.0,52,Damp Solutions UK - Manchester,Open · Closes 5 pm ,0800 099 6350,dampsolutionsuk.co.uk,https://www.dampsolutionsuk.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Response Bioclean Specialist cleaning 24/7,4.9,41,Environmental health service,Open 24 hours,0333 772 0638,responsebioclean.com,https://www.responsebioclean.com/,False,False
+mould_manchester,2026-12-02T12:26:57,Rainbow Restoration,5.0,1,Rainbow Restoration,Open 24 hours,0161 464 8014,central-manchester.rainbowrestoration.co.uk,https://central-manchester.rainbowrestoration.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Clean Air Control Ltd black mould specialists,5.0,14,Clean Air Control Ltd black mould specialists,Open · Closes 8:30 pm ,01204 840011,cleanaircontrol.co.uk,https://cleanaircontrol.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Damp Consultants - Manchester,5.0,13,Damp Consultants - Manchester,Open · Closes 6 pm ,0333 533 4128,dampconsultants.com,http://www.dampconsultants.com/,False,False
+mould_manchester,2026-12-02T12:26:57,Restorations (UK) - Dehumidifier Hire - Fire and Flood Damage - Manchester,5.0,10,Water damage restoration service,Open 24 hours,0800 092 6123,restorations-uk.com,https://www.restorations-uk.com/,False,False
+mould_manchester,2026-12-02T12:26:57,Complete Plastering and Damp Proofing Solutions Ltd,5.0,5,Complete Plastering and Damp Proofing Solutions Ltd,Open · Closes 6 pm ,,completeplasteringanddampproofing.co.uk,https://completeplasteringanddampproofing.co.uk/,False,True
+mould_manchester,2026-12-02T12:26:57,Manchester House Cleaning Services,4.9,205,Manchester House Cleaning Services,Open 24 hours,0161 676 2888,manchesterhousecleaningservices.co.uk,https://www.manchesterhousecleaningservices.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,SBC Damp Proofing Ltd,4.5,69,SBC Damp Proofing Ltd,Open 24 hours,0161 706 0555,sbcdampproofing.com,http://www.sbcdampproofing.com/,False,False
+mould_manchester,2026-12-02T12:26:57,Manchester Cleaner,5.0,2,Manchester Cleaner,,0161 823 0200,manchestercleaner.co.uk,https://www.manchestercleaner.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Damp Proofing Manchester,,0,Damp Proofing Manchester,Open · Closes 10 pm,,damp-proofing.net,http://damp-proofing.net/manchester,False,False
+mould_manchester,2026-12-02T12:26:57,Domestic-Air Ltd,5.0,12,Domestic-Air Ltd,Open · Closes 6 pm ,0800 048 7056,domestic-air.com,https://www.domestic-air.com/,False,False
+mould_manchester,2026-12-02T12:26:57,WinVerse Limited,4.9,58,WinVerse Limited,Open 24 hours,0161 821 0317,winverse.co.uk,https://www.winverse.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Mould Specialists UK,4.5,8,Mould Specialists UK,Open · Closes 5:30 pm ,0161 393 2970,mouldspecialistsuk.co.uk,https://mouldspecialistsuk.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Reinstate North West,4.9,29,Reinstate North West,Open 24 hours,07398 225593,waterdamagedrying.co.uk,https://www.waterdamagedrying.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Mould Away,,0,Mould Away,,07949 809550,mouldaway.co.uk,http://mouldaway.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,M14 Valeters,5.0,113,Valeting service,Open 24 hours,07440 151765,m14valeters.co.uk,https://www.m14valeters.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Fine Castings Ltd,5.0,214,Fine Castings Ltd,Open · Closes 5 pm ,0161 205 2849,finecastings.co.uk,https://finecastings.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Bandbox Laundry and Dry cleaners,4.5,428,Bandbox Laundry and Dry cleaners,Open · Closes 9 pm ,0161 425 5940,bandboxlaundry.com,https://bandboxlaundry.com/,False,False
+mould_manchester,2026-12-02T12:26:57,Water Treatment Services,5.0,3,Water Treatment Services,Open · Closes 6 pm ,0330 223 3131,watertreatmentservices.co.uk,https://watertreatmentservices.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Fresh Car Valeting Manchester,4.9,412,Fresh Car Valeting Manchester,Open · Closes 5 pm,,freshcar.co.uk,https://www.freshcar.co.uk/england-locations/north-west/car-valeting-manchester/,False,False
+mould_manchester,2026-12-02T12:26:57,Done N Dusted Detailing Manchester,4.9,123,Done N Dusted Detailing Manchester,Open · Closes 5:30 pm ,07742 874637,donendusteddetailing.co.uk,https://donendusteddetailing.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Rainbow Restoration Stockport,5.0,24,Rainbow Restoration Stockport,Open 24 hours,0161 850 9290,stockport.rainbowrestoration.co.uk,https://stockport.rainbowrestoration.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Mould Prevent UK,5.0,12,Mould Prevent UK,Open · Closes 5 pm ,0333 577 2242,mouldpreventuk.com,https://mouldpreventuk.com/,False,True
+mould_manchester,2026-12-02T12:26:57,Housing disrepair Claims - Manchester UK,4.9,93,Housing disrepair Claims - Manchester UK,Open · Closes 5 pm ,07460 570991,hdr-claims.uk,https://hdr-claims.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Village Dry Cleaners Limited,4.7,197,Village Dry Cleaners Limited,Open · Closes 4:30 pm ,0161 860 4451,villagedrycleaners.com,http://www.villagedrycleaners.com/,False,False
+mould_manchester,2026-12-02T12:26:57,Mould Removal NW Ltd,5.0,109,Mould Removal NW Ltd,Open · Closes 5 pm ,07885 545737,mouldremovalnorthwest.co.uk,http://www.mouldremovalnorthwest.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Quality Tile Care Ltd,5.0,132,Quality Tile Care Ltd,Open · Closes 5 pm ,07598 913581,qualitytilecare.co.uk,https://www.qualitytilecare.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Faizan Painters Manchester,4.9,55,Faizan Painters Manchester,Open 24 hours,07564 764443,faizanpainters.co.uk,https://faizanpainters.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,P-Laser UK,,0,P-Laser UK,Open · Closes 4:30 pm ,0161 818 9197,p-laser.co.uk,http://p-laser.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,M4 Car Wash & Tyres LTD,5.0,212,Car wash,Open · Closes 6:30 pm ,07383 359101,m4carwashtyres.co.uk,https://m4carwashtyres.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,We Do Cleaning Services Ltd,4.9,92,We Do Cleaning Services Ltd,Open · Closes 9 pm ,07493 610274,wedocleaningservices.com,https://wedocleaningservices.com/,False,True
+mould_manchester,2026-12-02T12:26:57,"Hobs 3D, Deansgate",5.0,2,Open,Open · Closes 5:30 pm ,0161 233 1940,hobs3d.com,https://hobs3d.com/,False,False
+mould_manchester,2026-12-02T12:26:57,Sorted. Property Maintenance Group,5.0,6,Property management company,Open 24 hours,07481 909711,sorted-mcr.com,http://www.sorted-mcr.com/,False,False
+mould_manchester,2026-12-02T12:26:57,Valeting Centre & Hand Car Wash,4.2,229,Valeting Centre & Hand Car Wash,Open · Closes 6 pm ,07759 494177,,,False,False
+mould_manchester,2026-12-02T12:26:57,Housing Disrepair Claims,5.0,5,Housing Disrepair Claims,Open · Closes 8 pm ,0161 524 4305,,,False,False
+mould_manchester,2026-12-02T12:26:57,Hobs 3D,4.8,25,Open,Open · Closes 5:30 pm ,0161 233 1949,hobs3d.com,https://hobs3d.com/branches/manchester/,False,False
+mould_manchester,2026-12-02T12:26:57,Peter Cox - Manchester,4.6,77,Peter Cox - Manchester,Open 24 hours,0161 464 4864,petercox.com,https://www.petercox.com/,False,False
+mould_manchester,2026-12-02T12:26:57,Damp Busters Ltd,5.0,10,Damp Busters Ltd,Open · Closes 5 pm ,07788 763615,dampbustersltd.com,http://www.dampbustersltd.com/,False,False
+mould_manchester,2026-12-02T12:26:57,Spotless Sneaks,5.0,6,Spotless Sneaks,,07585 771178,spotlesssneaks.com,http://www.spotlesssneaks.com/,False,False
+mould_manchester,2026-12-02T12:26:57,Bhs painting and decorating,5.0,1,Bhs painting and decorating,Open · Closes 5 pm ,0161 554 0341,bhsdampandmould.co.uk,https://bhsdampandmould.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,MANCHESTER ROOFS LTD,5.0,142,MANCHESTER ROOFS LTD,Open 24 hours,0161 390 0436,manchesterroofs.co.uk,http://manchesterroofs.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Peter Mount Building,4.5,59,Peter Mount Building,,,,,False,False
+mould_manchester,2026-12-02T12:26:57,Ever Prime Painting and Decorating,4.9,128,Ever Prime Painting and Decorating,Open 24 hours,07359 772816,everprimepainters.co.uk,http://everprimepainters.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Helpful Home,4.7,63,Helpful Home,Open · Closes 3 pm ,0161 973 8217,helpfulhome.co.uk,https://helpfulhome.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Mould Treatment Services,,0,Mould Treatment Services,Open · Closes 5 pm ,07949 277453,,,False,False
+mould_manchester,2026-12-02T12:26:57,"ICE Cleaning Solutions - Commercial Cleaning, Industrial Cleaning & Domestic Cleaning Experts",,0,No reviews,Temporarily closed,0161 516 5215,icecleaning.co.uk,http://icecleaning.co.uk/,False,False
+mould_manchester,2026-12-02T12:26:57,Rinse Works Motor Works Manchester,4.7,95,Vehicle Repairs,Temporarily closed,0161 533 0794,alexanderautocare.co.uk,http://alexanderautocare.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Olico Commercial Cleaning,5.0,448,Olico Commercial Cleaning,Open · Closes 7 pm ,0330 133 1094,olico.co.uk,http://www.olico.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,M & M Office Cleaning Services,5.0,19,M & M Office Cleaning Services,Open · Closes 5 pm ,0161 832 4822,mmofficecleaningservicesltdmanchester.co.uk,https://mmofficecleaningservicesltdmanchester.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Kinderlee Cleaning,5.0,110,Kinderlee Cleaning,Open 24 hours,0161 438 6021,kinderleecleaning.co.uk,http://www.kinderleecleaning.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Harrison Cleaning Specialists Ltd,4.9,19,Harrison Cleaning Specialists Ltd,Open · Closes 10 pm ,0161 740 1381,harrisoncleaning.co.uk,http://www.harrisoncleaning.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Cleaners With Pride,4.9,851,Cleaners With Pride,Open 24 hours,07840 017649,cleanerswithpride.co.uk,https://www.cleanerswithpride.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Quest Clean Ltd,5.0,42,Quest Clean Ltd,Open · Closes 6 pm ,0161 394 0869,questclean.co.uk,https://www.questclean.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Keystone Commercial Cleaning,5.0,2,Keystone Commercial Cleaning,Open 24 hours,07354 890539,,,False,False
+office_manchester,2026-12-02T12:23:53,The Professional Cleaning Co,4.8,68,The Professional Cleaning Co,Open · Closes 6 pm ,0161 307 3373,theprofessionalcleaningcompany.co.uk,https://www.theprofessionalcleaningcompany.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Pure & Sure,5.0,161,Pure & Sure,Open · Closes 5 pm ,07538 791353,pureandsure.co.uk,http://www.pureandsure.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Homeclean Manchester,4.3,63,Homeclean Manchester,Open · Closes 7:30 pm ,0161 241 2761,homeclean.co.uk,http://www.homeclean.co.uk/manchester/,False,False
+office_manchester,2026-12-02T12:23:53,Frontline Cleaners Manchester.,4.8,50,Cleaners,Open · Closes 7 pm ,07513 442399,frontlineexpress.co.uk,https://frontlineexpress.co.uk/,False,True
+office_manchester,2026-12-02T12:23:53,TCG Cleaning Group,4.8,85,TCG Cleaning Group,Open · Closes 6 pm ,07547 211213,tcgcleaninggroup.com,https://www.tcgcleaninggroup.com/,False,False
+office_manchester,2026-12-02T12:23:53,Thoroughclean,5.0,11,Thoroughclean,Open · Closes 5 pm ,07749 596659,thoroughcleanup.co.uk,http://www.thoroughcleanup.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Total Clean Manchester,4.3,6,Total Clean Manchester,Open now,0161 207 2013,totalclean.co.uk,https://www.totalclean.co.uk/manchester/,False,False
+office_manchester,2026-12-02T12:23:53,Bloom Clean Services,,0,Bloom Clean Services,Open · Closes 9 pm ,07305 305086,bloomcleanservices.co.uk,https://bloomcleanservices.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Office Cleaning Manchester,,0,Office Cleaning Manchester,,0161 820 4421,,,False,False
+office_manchester,2026-12-02T12:23:53,Manchester House Cleaning Services,4.9,205,Manchester House Cleaning Services,Open 24 hours,0161 676 2888,manchesterhousecleaningservices.co.uk,https://www.manchesterhousecleaningservices.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Ivory Cleaning Company,4.8,20,Ivory Cleaning Company,Open · Closes 10 pm ,0161 393 9247,ivorycleaning.co.uk,https://www.ivorycleaning.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,White Regal Cleaning Services,4.8,31,White Regal Cleaning Services,Open · Closes 8 pm ,0161 399 1632,whiteregal.co.uk,http://www.whiteregal.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,FirstMaid Cleaners,4.3,188,FirstMaid Cleaners,Open · Closes 6 pm ,,firstmaid.co.uk,https://firstmaid.co.uk/,False,True
+office_manchester,2026-12-02T12:23:53,ServiceMaster Manchester,4.3,27,Sponsored,Open · Closes 4:30 pm ,0161 905 3000,,,True,False
+office_manchester,2026-12-02T12:23:53,Excel Cleaning Service,5.0,1,Excel Cleaning Service,Open · Closes 9 pm ,0161 410 0785,,,False,False
+office_manchester,2026-12-02T12:23:53,Clever Services Ltd,5.0,11,Clever Services Ltd,Open 24 hours,07902 473954,facebook.com,https://www.facebook.com/clevercleaningservices,False,False
+office_manchester,2026-12-02T12:23:53,Cloud Facilities Services Group,4.5,23,Cloud Facilities Services Group,Open · Closes 4 pm ,0161 974 5800,cloudfsg.com,https://cloudfsg.com/,False,False
+office_manchester,2026-12-02T12:23:53,Pure Cleaning Manchester,5.0,5,Pure Cleaning Manchester,Open 24 hours,0161 388 1724,purecleaningmanchester.co.uk,https://www.purecleaningmanchester.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Luminare Services,4.9,28,Luminare Services,Open · Closes 7 pm ,0161 524 8139,luminareservices.com,https://www.luminareservices.com/,False,False
+office_manchester,2026-12-02T12:23:53,MT cleaning services Manchester,5.0,1,MT cleaning services Manchester,,07831 982267,site-jadyxaym8.godaddysites.com,https://site-jadyxaym8.godaddysites.com/,False,False
+office_manchester,2026-12-02T12:23:53,Manchester Contractors,4.3,34,Manchester Contractors,Open 24 hours,0330 122 2919,manchestercontractors.co.uk,http://www.manchestercontractors.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Welpol Contract Cleaning Manchester,5.0,6,Welpol Contract Cleaning Manchester,Open · Closes 8 pm ,0161 960 0053,welpol.co.uk,https://welpol.co.uk/contract-cleaning/manchester/,False,False
+office_manchester,2026-12-02T12:23:53,WinVerse Limited,4.9,58,WinVerse Limited,Open 24 hours,0161 821 0317,winverse.co.uk,https://www.winverse.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Freeway Cleaning Services,5.0,17,Freeway Cleaning Services,Open · Closes 5 pm ,07540 350617,hvacman.com,https://hvacman.com/,False,False
+office_manchester,2026-12-02T12:23:53,Cleaniq Services,5.0,22,Cleaniq Services,Open · Closes 6 pm ,07846 726428,cleaniqservices.com,https://www.cleaniqservices.com/services,False,False
+office_manchester,2026-12-02T12:23:53,Good As New Commercial Cleaning,,0,Good As New Commercial Cleaning,Open · Closes 6 pm ,0161 543 5911,goodasnewcommercialcleaning.com,https://goodasnewcommercialcleaning.com/,False,False
+office_manchester,2026-12-02T12:23:53,Platinum 5 Cleaning,4.5,75,House cleaning service,Open · Closes 10 pm ,0161 327 3859,platinum5cleaning.co.uk,http://www.platinum5cleaning.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Man & Machine,5.0,76,Carpet Cleaning Manchester,Open 24 hours,07774 502832,man-machine-cleaning.co.uk,https://man-machine-cleaning.co.uk/,False,True
+office_manchester,2026-12-02T12:23:53,Evergleam cleaning Manchester,5.0,3,Evergleam cleaning Manchester,Open · Closes 9 pm ,07470 977165,,,False,False
+office_manchester,2026-12-02T12:23:53,YCM Commercial Cleaning Manchester,,0,YCM Commercial Cleaning Manchester,Open · Closes 8 pm,,ycmltd.co.uk,https://www.ycmltd.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,A&K Cleaning And Services Ltd.,5.0,8,House cleaning service,Open 24 hours,07480 257737,ankcleaningservices.com,https://ankcleaningservices.com/,False,False
+office_manchester,2026-12-02T12:23:53,Lemon Commercial Cleaning Group,5.0,2,Lemon Commercial Cleaning Group,Open · Closes 6 pm ,0161 359 3761,lemonccg.co.uk,https://lemonccg.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Alpo Cleaning Solutions Ltd,4.4,12,Alpo Cleaning Solutions Ltd,Open · Closes 6 pm ,07519 930485,alpocleaning.com,http://alpocleaning.com/,False,False
+office_manchester,2026-12-02T12:23:53,Venia Cleaning Co,4.9,25,Venia Cleaning Co,Open 24 hours,0161 706 2428,veniacleaning.co.uk,https://veniacleaning.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,NECS Cleaning,3.7,3,NECS Cleaning,Open · Closes 5 pm ,0800 328 8933,necscleaning.co.uk,https://necscleaning.co.uk/branches/north-west/,False,False
+office_manchester,2026-12-02T12:23:53,Archer Window Cleaning,4.9,65,Archer Window Cleaning,Open · Closes 5:30 pm ,0161 870 6503,archerwindowcleaning.co.uk,https://www.archerwindowcleaning.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Best Clean Direct,5.0,8,Best Clean Direct,Open · Closes 6 pm ,0161 732 7007,best-clean-direct.co.uk,http://www.best-clean-direct.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Cleanpal Services,4.5,8,Cleanpal Services,Open · Closes 5 pm ,0161 222 4227,cleanpalservices.co.uk,http://www.cleanpalservices.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Welcome Cleaners,5.0,5,Welcome Cleaners,Open · Closes 5 pm ,07438 746722,welcomecleaners.co.uk,https://welcomecleaners.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Clean Genesis Limited,5.0,9,Clean Genesis Limited,Open · Closes 6 pm ,07810 239793,cleangenesis.co.uk,https://www.cleangenesis.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Mcr Cleaning Services Ltd,5.0,4,Mcr Cleaning Services Ltd,Open · Closes 7 pm ,07515 268724,mcrcleaningservicesltd.com,http://www.mcrcleaningservicesltd.com/,False,False
+office_manchester,2026-12-02T12:23:53,anyVision,5.0,40,anyVision,Open 24 hours,07424 974209,,,False,False
+office_manchester,2026-12-02T12:23:53,1st Call Cleaning Agency,5.0,6,House cleaning service,Open · Closes 6 pm ,0161 223 8088,1stcallbusinessservices.co.uk,https://www.1stcallbusinessservices.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,IAH Services,5.0,6,IAH Services,Open 24 hours,07561 668108,iahservices.com,https://www.iahservices.com/,False,False
+office_manchester,2026-12-02T12:23:53,HCS Cleaning Services Ltd,4.6,10,HCS Cleaning Services Ltd,Open · Closes 5:30 pm ,0161 791 0232,hcs-cleaning-services.co.uk,https://www.hcs-cleaning-services.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Prestige Refresh,5.0,204,Prestige Refresh,Open 24 hours,0161 667 5252,prestigerefresh.co.uk,https://prestigerefresh.co.uk/carpet-cleaners/greater-manchester/manchester/,False,False
+office_manchester,2026-12-02T12:23:53,Global Facility Management MCR Limited,4.9,20,Global Facility Management MCR Limited,Open · Closes 9 pm ,0330 551 3661,globalfacility.uk,https://globalfacility.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Exclusive Pro Cleaning,4.9,65,Exclusive Pro Cleaning,Open · Closes 8 pm ,0161 222 0076,exclusiveprocleaning.co.uk,https://exclusiveprocleaning.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,performance commercial cleaning,3.0,2,performance commercial cleaning,Open · Closes 6:30 pm ,0161 669 0938,performancecc.co.uk,https://www.performancecc.co.uk/,False,False
+office_manchester,2026-12-02T12:23:53,Manchester Biohazard & Crime Scene Cleanup,5.0,1,Manchester Biohazard & Crime Scene Cleanup,Open 24 hours,07898 340089,,,False,False
+office_manchester,2026-12-02T12:23:53,Class A Cleaning Ltd,5.0,4,Class A Cleaning Ltd,Open 24 hours,0333 666 1984,classacleaning.co.uk,https://www.classacleaning.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,KCP Cleans LTD,4.8,63,KCP Cleans LTD,Open 24 hours,0161 399 5738,kcpcleans.com,https://kcpcleans.com/,False,False
+office_stockport,2026-12-02T12:25:50,Home and Office Cleaning Services,5.0,1,Home and Office Cleaning Services,Open · Closes 5 am Thu ,07843 907173,,,False,False
+office_stockport,2026-12-02T12:25:50,Care4ul Cleaners Ltd,5.0,78,House cleaning service,Open · Closes 5 pm ,07783 350850,care4ulcleaners.co.uk,http://www.care4ulcleaners.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Poppies Domestic Cleaning Services In Stockport,4.3,19,Poppies Domestic Cleaning Services In Stockport,Open · Closes 5 pm ,0161 300 4530,poppies.co.uk,http://www.poppies.co.uk/stockport,False,False
+office_stockport,2026-12-02T12:25:50,Sparkle Cleaning Stockport,4.4,7,Sparkle Cleaning Stockport,Open · Closes 4:30 pm ,07979 916888,sparklecleaningstockport.co.uk,http://www.sparklecleaningstockport.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Bright & Beautiful Stockport,4.8,55,Bright & Beautiful Stockport,Open · Closes 5 pm ,07402 262580,brightandbeautifulhome.com,https://www.brightandbeautifulhome.com/locations/stockport/,False,False
+office_stockport,2026-12-02T12:25:50,SMC Premier Group,4.5,30,SMC Premier Group,Open · Closes 5 pm ,0161 282 6444,smcpremier.co.uk,https://www.smcpremier.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,The Big Orange Cleaning Company,4.7,18,The Big Orange Cleaning Company,Open 24 hours,0161 885 2118,thebigorangecleaningcompany.co.uk,https://thebigorangecleaningcompany.co.uk/contact-us.php,False,False
+office_stockport,2026-12-02T12:25:50,Carpet Cleaning In Stockport,5.0,147,Carpet Cleaning In Stockport,Open 24 hours,07554 933028,carpetcleaninginstockport.co.uk,https://www.carpetcleaninginstockport.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Sweep and Swab Stockport,5.0,1,Sweep and Swab Stockport,Open 24 hours,0161 823 0310,sweepandswabstockport.co.uk,https://www.sweepandswabstockport.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Grip Hygiene Supplies,5.0,25,Grip Hygiene Supplies,Open · Closes 5 pm ,0161 975 0484,griphygienesupplies.co.uk,http://griphygienesupplies.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Magic touch domestic and office cleaning,,0,Magic touch domestic and office cleaning,Open · Closes 9 pm ,07505 906297,,,False,False
+office_stockport,2026-12-02T12:25:50,Maid2Maid professional cleaning,4.9,7,House cleaning service,Open · Closes 4:30 pm ,0161 221 1763,maid2maid.co.uk,http://www.maid2maid.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Sparkling Gems Cleaning co,5.0,9,Sparkling Gems Cleaning co,Open · Closes 5 pm ,07553 452785,,,False,False
+office_stockport,2026-12-02T12:25:50,Squeaky Klean,3.0,2,Squeaky Klean,Open · Closes 5 pm ,07450 713713,squeakyklean.uk,https://www.squeakyklean.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Spring Bean Cleaning,5.0,3,Spring Bean Cleaning,Open 24 hours,07786 998229,springbeancleaning.co.uk,https://www.springbeancleaning.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Adept Clearance & Cleaning Services,5.0,3,Adept Clearance & Cleaning Services,Open · Closes 8 pm ,0161 483 1934,adeptcleaningservices.co.uk,http://www.adeptcleaningservices.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,M & M Office Cleaning Services,5.0,19,M & M Office Cleaning Services,Open · Closes 5 pm ,0161 832 4822,mmofficecleaningservicesltdmanchester.co.uk,https://mmofficecleaningservicesltdmanchester.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Dae cleaning services,,0,Dae cleaning services,Open · Closes 5 pm ,0161 706 0702,,,False,False
+office_stockport,2026-12-02T12:25:50,JEM Cleaning Limited,5.0,1,JEM Cleaning Limited,Open · Closes 8 pm ,0161 485 7995,jemcleaning.co.uk,http://www.jemcleaning.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Galan cleaning services Ltd,5.0,2,Galan cleaning services Ltd,Open 24 hours,07823 709235,facebook.com,https://www.facebook.com/profile.php,False,False
+office_stockport,2026-12-02T12:25:50,"Crystal Clear Window & Exterior Cleaning Services - Window Cleaners, Stockport",5.0,256,Window cleaning service,Open 24 hours,0161 480 9632,crystalclearwindowcleanersuk.co.uk,http://www.crystalclearwindowcleanersuk.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,PTP exterior cleaning,5.0,128,PTP exterior cleaning,Open · Closes 6 pm ,07999 492799,ptpexteriorcleaning.co.uk,https://ptpexteriorcleaning.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Platinum Floor Restoration Ltd,5.0,90,Platinum Floor Restoration Ltd,Open 24 hours,07745 759635,platinumcleaningcare.com,http://www.platinumcleaningcare.com/,False,False
+office_stockport,2026-12-02T12:25:50,Squeaky Pro Services,5.0,52,Squeaky Pro Services,Open · Closes 7 pm ,07990 309507,squeakyproservices.co.uk,https://www.squeakyproservices.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,D-Alpha Cleaning Services,5.0,17,D-Alpha Cleaning Services,Open · Closes 8 pm ,07960 196746,d-alphaservices.co.uk,https://d-alphaservices.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,(SMS) Stockport Maintenance Services,5.0,4,Gardener,Open · Closes 8 pm ,07543 082999,stockportmaintenance.co.uk,http://www.stockportmaintenance.co.uk/,False,True
+office_stockport,2026-12-02T12:25:50,Ever Brite Cleaning Service LTD,,0,Ever Brite Cleaning Service LTD,Open · Closes 5 pm ,0161 428 4900,everbritecleaning.co.uk,https://www.everbritecleaning.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,My Stockport Cleaner,5.0,4,My Stockport Cleaner,Open · Closes 5 pm ,0161 570 0234,mystockportcleaner.co.uk,http://www.mystockportcleaner.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Ivory Cleaning Company,4.8,20,Ivory Cleaning Company,Open · Closes 10 pm ,0161 393 9247,ivorycleaning.co.uk,https://www.ivorycleaning.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,The Diamond Service,5.0,2,The Diamond Service,Open · Closes 8 pm,,thediamondservice.com,https://thediamondservice.com/,False,False
+office_stockport,2026-12-02T12:25:50,AmKleen Cleaning Services Ltd,4.6,48,AmKleen Cleaning Services Ltd,Open · Closes 6 pm ,0161 768 2002,amkleen.co.uk,https://www.amkleen.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Revival Exteriors,5.0,216,Revival Exteriors,Open · Closes 9 pm ,07969 101094,revivalexteriors.co.uk,https://revivalexteriors.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,GMS Cleaning Services Ltd,4.5,2,GMS Cleaning Services Ltd,Open now,0161 430 4629,,,False,False
+office_stockport,2026-12-02T12:25:50,AZ Carpet & Upholstery Cleaning,4.9,177,AZ Carpet & Upholstery Cleaning,Open 24 hours,07800 835086,azcarpetcleaning.co.uk,https://azcarpetcleaning.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Hillgate Cleaning Services,,0,Hillgate Cleaning Services,Open · Closes 5 pm ,0800 772 0083,hillgatecleaningservices.co.uk,https://www.hillgatecleaningservices.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Premiserv FM Limited,3.7,9,Sponsored,Open · Closes 5 pm ,0161 864 2241,,,True,False
+office_stockport,2026-12-02T12:25:50,Alexander Cleaning Services,,0,Alexander Cleaning Services,,07799 592604,,,False,False
+office_stockport,2026-12-02T12:25:50,Copelands Cleaning Services,,0,Copelands Cleaning Services,Open · Closes 6 pm ,07875 740172,,,False,False
+office_stockport,2026-12-02T12:25:50,Diamond Home Support Stockport,4.8,25,Diamond Home Support Stockport,Open · Closes 6 pm ,0161 452 2331,diamondhomesupport.com,https://diamondhomesupport.com/domestic-cleaning/stockport/,False,False
+office_stockport,2026-12-02T12:25:50,More Than Clean,5.0,1,More Than Clean,Open 24 hours,07515 389991,,,False,False
+office_stockport,2026-12-02T12:25:50,CLEAN ENERGY CONSULTING LIMITED,,0,CLEAN ENERGY CONSULTING LIMITED,Open 24 hours,07488 855390,deepcleanmastersuk.com,https://deepcleanmastersuk.com/,False,False
+office_stockport,2026-12-02T12:25:50,Houseproud cleaning services,5.0,4,Houseproud cleaning services,Open · Closes 9 pm ,0161 292 5047,houseproudstockport.co.uk,http://www.houseproudstockport.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,Universal Support Services Group (USSG) LTD,4.6,44,Cleaners,Open · Closes 5 pm ,0330 341 2124,ussgl.co.uk,https://ussgl.co.uk/security-services-in-stockport/,False,False
+office_stockport,2026-12-02T12:25:50,Total Clean Manchester,4.3,6,Total Clean Manchester,Open now,0161 207 2013,totalclean.co.uk,https://www.totalclean.co.uk/manchester/,False,False
+office_stockport,2026-12-02T12:25:50,Totally Local Company,3.4,37,Totally Local Company,Open · Closes 5 pm ,0161 474 5584,totallylocalcompany.co.uk,http://www.totallylocalcompany.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,SureCare Stockport,5.0,7,SureCare Stockport,Open · Closes 5 pm ,0161 823 7566,surecare.co.uk,https://www.surecare.co.uk/stockport/,False,False
+office_stockport,2026-12-02T12:25:50,The Professional Cleaning Co,4.8,68,The Professional Cleaning Co,Open · Closes 6 pm ,0161 307 3373,theprofessionalcleaningcompany.co.uk,https://www.theprofessionalcleaningcompany.co.uk/,False,False
+office_stockport,2026-12-02T12:25:50,One Love Care,5.0,1,One Love Care,Open · Closes 6 pm ,07459 845395,onelovecareuk.com,https://onelovecareuk.com/,False,False
+office_stockport,2026-12-02T12:25:50,K G S Window Cleaning,4.0,4,K G S Window Cleaning,Open · Closes 5 pm ,07876 404269,kgswindowcleaning.co.uk,http://www.kgswindowcleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Elbow Grease Oven Cleaning,5.0,513,Elbow Grease Oven Cleaning,Open · Closes 5 pm ,0161 956 2994,elbowgreaseovencleaning.co.uk,http://www.elbowgreaseovencleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Oven Cleaning Hero,5.0,38,Oven Cleaning Hero,Open · Closes 7 pm ,0161 883 7993,ovencleaninghero.co.uk,https://ovencleaninghero.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Cleaners With Pride,4.9,851,Cleaners With Pride,Open 24 hours,07840 017649,cleanerswithpride.co.uk,https://www.cleanerswithpride.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Universal Oven Cleaning LTD,5.0,11,Universal Oven Cleaning LTD,Open · Closes 10 pm ,07405 878447,universalovencleaning.co.uk,https://universalovencleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,BH Professional Oven Cleaning,5.0,379,BH Professional Oven Cleaning,Open 24 hours,07516 981441,bhprofessionalovencleaning.co.uk,https://www.bhprofessionalovencleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Oven cleaning manchester,5.0,3,Oven cleaning manchester,Temporarily closed,07783 588859,,,False,False
+oven_manchester,2026-12-02T12:22:33,Vengeance Oven Cleaning,5.0,259,Vengeance Oven Cleaning,Open · Closes 5:30 pm ,07840 546633,vengeanceovencleaning.co.uk,https://vengeanceovencleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,P J R Oven Cleaning,5.0,259,P J R Oven Cleaning,Open · Closes 8 pm ,0161 505 0828,pjrovencleaning.co.uk,https://pjrovencleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Ellison's Oven Cleaning,5.0,17,Cleaners,Open · Closes 8 pm ,07722 929203,ellisonsovencleaning.co.uk,https://www.ellisonsovencleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Prestige Oven Cleaning North Manchester,5.0,273,Prestige Oven Cleaning North Manchester,Open · Closes 6 pm,,pocn.uk,http://www.pocn.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,OVENCLEAN - Manchester,5.0,1,OVENCLEAN - Manchester,Open now,0800 840 7127,ovenclean.com,https://www.ovenclean.com/local-oven-cleaning/greater-manchester/,False,False
+oven_manchester,2026-12-02T12:22:33,Barton Oven Cleaning,5.0,19,Barton Oven Cleaning,Open · Closes 4 pm ,07525 657244,bartonovencleaning.com,http://www.bartonovencleaning.com/,False,False
+oven_manchester,2026-12-02T12:22:33,Complete Oven and Carpet Cleaning,5.0,272,Complete Oven and Carpet Cleaning,Open now,07715 992178,,,False,False
+oven_manchester,2026-12-02T12:22:33,Ovenclean Manchester & Warrington,5.0,45,Ovenclean Manchester & Warrington,Open 24 hours,07904 476223,ovenclean.com,https://www.ovenclean.com/local-oven-cleaning/norfolk/central-nortfolk/cheshire/warrington/,False,False
+oven_manchester,2026-12-02T12:22:33,Prestige Oven Cleaning,5.0,96,Prestige Oven Cleaning,Open · Closes 5:30 pm ,0161 338 7698,prestigeovencleaning.co.uk,http://www.prestigeovencleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,GMH Oven Cleaning,5.0,37,GMH Oven Cleaning,Open · Closes 6 pm ,07432 600079,gmh-ovens.co.uk,http://gmh-ovens.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Captain's Oven Gleam,5.0,23,Cleaning service,Open now,07375 378134,,,False,False
+oven_manchester,2026-12-02T12:22:33,MSG Cleaners Manchester,4.8,30,MSG Cleaners Manchester,Open 24 hours,0333 054 0291,msgcleaners.co.uk,http://www.msgcleaners.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Bolton Oven Cleaning Specialists,5.0,332,Bolton Oven Cleaning Specialists,Open · Closes 5 pm ,07877 655200,boltonovencleaning.co.uk,http://boltonovencleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,AmKleen Cleaning Services Ltd,4.6,48,AmKleen Cleaning Services Ltd,Open · Closes 6 pm ,0161 768 2002,amkleen.co.uk,https://www.amkleen.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Manchester House Cleaning Services,4.9,205,Manchester House Cleaning Services,Open 24 hours,0161 676 2888,manchesterhousecleaningservices.co.uk,https://www.manchesterhousecleaningservices.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Best Cleaners LTD,5.0,39,Best Cleaners LTD,Open 24 hours,07352 003376,,,False,False
+oven_manchester,2026-12-02T12:22:33,Kinderlee Cleaning,5.0,110,Kinderlee Cleaning,Open 24 hours,0161 438 6021,kinderleecleaning.co.uk,http://www.kinderleecleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Pride of ovens,3.2,18,Pride of ovens,Temporarily closed,07913 809486,,,False,False
+oven_manchester,2026-12-02T12:22:33,Thoroughclean,5.0,11,Thoroughclean,Open · Closes 5 pm ,07749 596659,thoroughcleanup.co.uk,http://www.thoroughcleanup.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,FirstMaid Cleaners,4.3,188,FirstMaid Cleaners,Open · Closes 6 pm ,,firstmaid.co.uk,https://firstmaid.co.uk/,False,True
+oven_manchester,2026-12-02T12:22:33,MOVE & CLEAN,,0,MOVE & CLEAN,,07570 226644,,,False,False
+oven_manchester,2026-12-02T12:22:33,Clean Genesis Limited,5.0,9,Clean Genesis Limited,Open · Closes 6 pm ,07810 239793,cleangenesis.co.uk,https://www.cleangenesis.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Home Troops,5.0,14,Home Troops,Open · Closes 6 pm ,0161 399 2603,hometroops.co.uk,https://www.hometroops.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Refresh Oven Cleaning,4.6,29,Refresh Oven Cleaning,Open · Closes 6 pm ,0161 962 4845,refreshovens.co.uk,http://www.refreshovens.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,The Professional Cleaning Co,4.8,68,The Professional Cleaning Co,Open · Closes 6 pm ,0161 307 3373,theprofessionalcleaningcompany.co.uk,https://www.theprofessionalcleaningcompany.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Manchester Cleaner,5.0,2,Manchester Cleaner,,0161 823 0200,manchestercleaner.co.uk,https://www.manchestercleaner.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Excel Cleaning Service,5.0,1,Excel Cleaning Service,Open · Closes 9 pm ,0161 410 0785,,,False,False
+oven_manchester,2026-12-02T12:22:33,Cleaniq Services,5.0,22,Cleaniq Services,Open · Closes 6 pm ,07846 726428,cleaniqservices.com,https://www.cleaniqservices.com/services,False,False
+oven_manchester,2026-12-02T12:22:33,Super Dave's Oven Cleaning,5.0,1,Cleaners,Open · Closes 7 pm ,07739 839022,superdaveovencleaning.co.uk,https://superdaveovencleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Clean Cribs,5.0,28,Clean Cribs,Open 24 hours,07476 949278,cleancribs.co.uk,http://cleancribs.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Oven Wizards Manchester South,5.0,3,Oven Wizards Manchester South,Open · Closes 5 pm ,07580 765765,ovenwizards.com,https://www.ovenwizards.com/oven-cleaning/Manchester-South,False,False
+oven_manchester,2026-12-02T12:22:33,Frontline Cleaners Manchester.,4.8,50,Cleaners,Open · Closes 7 pm ,07513 442399,frontlineexpress.co.uk,https://frontlineexpress.co.uk/,False,True
+oven_manchester,2026-12-02T12:22:33,3N Cleaners,5.0,13,House cleaning service,Open · Closes 5 pm ,07950 214659,3ncleaners.co.uk,https://www.3ncleaners.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Platinum 5 Cleaning,4.5,75,House cleaning service,Open · Closes 10 pm ,0161 327 3859,platinum5cleaning.co.uk,http://www.platinum5cleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,R&M Cleaning Solutions Ltd,5.0,35,R&M Cleaning Solutions Ltd,Open 24 hours,07546 577657,rmmcr.co.uk,https://www.rmmcr.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,AJOL Cleaning Services Manchester,4.6,30,AJOL Cleaning Services Manchester,Open 24 hours,07493 253331,ajolcleaningservices.co.uk,http://www.ajolcleaningservices.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Apartment Clean UK,4.8,15,Apartment Clean UK,Open 24 hours,07554 933028,apartmentclean.co.uk,https://www.apartmentclean.co.uk/end-of-tenancy-cleaning-manchester/,False,False
+oven_manchester,2026-12-02T12:22:33,Welcome Cleaners,5.0,5,Welcome Cleaners,Open · Closes 5 pm ,07438 746722,welcomecleaners.co.uk,https://welcomecleaners.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Exclusive Pro Cleaning,4.9,65,Exclusive Pro Cleaning,Open · Closes 8 pm ,0161 222 0076,exclusiveprocleaning.co.uk,https://exclusiveprocleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Stockport Oven Cleaning,4.8,29,Stockport Oven Cleaning,Open · Closes 6 pm ,07816 372093,stockportovencleaning.co.uk,http://www.stockportovencleaning.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Pure Cleaning Manchester,5.0,5,Pure Cleaning Manchester,Open 24 hours,0161 388 1724,purecleaningmanchester.co.uk,https://www.purecleaningmanchester.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,anyVision,5.0,40,anyVision,Open 24 hours,07424 974209,,,False,False
+oven_manchester,2026-12-02T12:22:33,Clean ease,4.7,29,Clean ease,Open · Closes 5 pm ,07578 654770,facebook.com,http://facebook.com/profile.php,False,False
+oven_manchester,2026-12-02T12:22:33,OVENOVA Oven Cleaning in Stockport,5.0,5,OVENOVA Oven Cleaning in Stockport,Open · Closes 6 pm ,07776 744453,ovenova.co.uk,https://www.ovenova.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,oven refresh - OVEN CLEANING BOLTON,5.0,338,oven refresh - OVEN CLEANING BOLTON,Open 24 hours,07935 708090,ovenrefresh.com,http://www.ovenrefresh.com/,False,False
+oven_manchester,2026-12-02T12:22:33,No More Chores Oven Cleaning,5.0,36,No More Chores Oven Cleaning,,07464 638033,nomorechores.co.uk,https://www.nomorechores.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,OvenGleamers Manchester,4.7,14,OvenGleamers Manchester,Temporarily closed,01706 587077,ovengleamers.com,https://www.ovengleamers.com/,False,False
+oven_manchester,2026-12-02T12:22:33,WinVerse Limited,4.9,58,WinVerse Limited,Open 24 hours,0161 821 0317,winverse.co.uk,https://www.winverse.co.uk/,False,False
+oven_manchester,2026-12-02T12:22:33,Oven Wizards Bury,4.4,30,Oven Wizards Bury,Open 24 hours,0161 761 7592,ovenwizards.com,http://www.ovenwizards.com/bury,False,False
+oven_manchester,2026-12-02T12:22:33,Isla Rose cleaning services LTD,4.6,40,Isla Rose cleaning services LTD,Open · Closes 8 pm ,07880 877259,rafikicleaningservices.co.uk,http://rafikicleaningservices.co.uk/,False,False
+oven_stockport,2026-12-02T12:23:30,BH Professional Oven Cleaning,5.0,379,BH Professional Oven Cleaning,Open 24 hours,07516 981441,bhprofessionalovencleaning.co.uk,https://www.bhprofessionalovencleaning.co.uk/,False,False
+oven_stockport,2026-12-02T12:23:30,Stockport Oven Cleaning,4.8,29,Stockport Oven Cleaning,Open · Closes 6 pm ,07816 372093,stockportovencleaning.co.uk,http://www.stockportovencleaning.co.uk/,False,False
+oven_stockport,2026-12-02T12:23:30,Stockport Oven Cleaning,5.0,2,Stockport Oven Cleaning,,0161 217 9036,stockportovencleaning.co.uk,http://stockportovencleaning.co.uk/,False,False
+oven_stockport,2026-12-02T12:23:30,Oven proud,5.0,6,Oven proud,Open · Closes 2 pm ,07762 956453,,,False,False
+oven_stockport,2026-12-02T12:23:30,Oven cleaning manchester,5.0,3,Oven cleaning manchester,Temporarily closed,07783 588859,,,False,False
+oven_stockport,2026-12-02T12:23:30,Captain's Oven Gleam,5.0,23,Cleaning service,Open now,07375 378134,,,False,False
+oven_stockport,2026-12-02T12:23:30,Elbow Grease Oven Cleaning,5.0,513,Elbow Grease Oven Cleaning,Open · Closes 5 pm ,0161 956 2994,elbowgreaseovencleaning.co.uk,http://www.elbowgreaseovencleaning.co.uk/,False,False
+oven_stockport,2026-12-02T12:23:30,OVENOVA Oven Cleaning in Stockport,5.0,5,OVENOVA Oven Cleaning in Stockport,Open · Closes 6 pm ,07776 744453,ovenova.co.uk,https://www.ovenova.co.uk/,False,False
+oven_stockport,2026-12-02T12:23:30,Barton Oven Cleaning,5.0,19,Barton Oven Cleaning,Open · Closes 4 pm ,07525 657244,bartonovencleaning.com,http://www.bartonovencleaning.com/,False,False
+oven_stockport,2026-12-02T12:23:30,Universal Oven Cleaning LTD,5.0,11,Universal Oven Cleaning LTD,Open · Closes 10 pm ,07405 878447,universalovencleaning.co.uk,https://universalovencleaning.co.uk/,False,False
+oven_stockport,2026-12-02T12:23:30,Oven Cleaners Stockport,,0,Oven Cleaners Stockport,Temporarily closed,07790 920980,,,False,False
+pat_manchester,2026-12-02T12:25:32,PAT Master (PAT Testing Specialists),1.0,1,Electrician,Open 24 hours,0161 972 0508,pattestingspecialists.co.uk,https://pattestingspecialists.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,HT PAT Testing Ltd,5.0,124,HT PAT Testing Ltd,Open · Closes 5 pm ,0800 848 8008,htpattesting.co.uk,https://htpattesting.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Pat Testing In Manchester,,0,Pat Testing In Manchester,Open now,0161 788 0045,,,False,False
+pat_manchester,2026-12-02T12:25:32,NW Pat Testing,,0,NW Pat Testing,Open · Closes 8 pm ,07760 710919,nwpattesting.co.uk,https://www.nwpattesting.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Green Light Electrical Testing,,0,Green Light Electrical Testing,Open · Closes 6 pm ,0161 327 4101,greenlight-test.co.uk,https://www.greenlight-test.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Acertest Electrical Safety Solutions,5.0,4,Acertest Electrical Safety Solutions,Open 24 hours,0800 084 2314,acertest.co.uk,https://acertest.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,MAP Electrical,5.0,128,MAP Electrical,Open · Closes 8 pm ,07466 889440,mapelectrical.co.uk,http://www.mapelectrical.co.uk/,False,True
+pat_manchester,2026-12-02T12:25:32,Pyramid Services (Manchester),5.0,1,Electrician,Open · Closes 5 pm ,0113 418 2086,pyramidserv.co.uk,https://pyramidserv.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Kennedy Pat Testing,5.0,2,Kennedy Pat Testing,Open · Closes 10 pm ,0161 850 2274,,,False,False
+pat_manchester,2026-12-02T12:25:32,Green Tag PAT (PAT Testing),5.0,10,Electrician,Open · Closes 10 pm ,07440 262813,greentagpat.co.uk,https://www.greentagpat.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,JDC Powertools and Portable Apliance Testing (P.A.T),4.0,1,Engineer,Open · Closes 5:30 pm ,07776 354415,,,False,False
+pat_manchester,2026-12-02T12:25:32,Manchester EICR Limited,5.0,660,Manchester EICR Limited,Open · Closes 6 pm ,0161 410 3427,manchestereicr.com,https://manchestereicr.com/,False,False
+pat_manchester,2026-12-02T12:25:32,Pat Testing Solutions Manchester,4.7,14,Pat Testing Solutions Manchester,Open · Closes 8:30 pm ,07955 863182,pattestingsolutionsmanchester.co.uk,http://www.pattestingsolutionsmanchester.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,OJT Electrical Testing Ltd,5.0,36,OJT Electrical Testing Ltd,Open · Closes 5 pm ,07770 886644,ojtelectrical.co.uk,http://www.ojtelectrical.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,PD PAT Testing,,0,PD PAT Testing,Open · Closes 5 pm ,0161 399 4297,pdpattesting.co.uk,https://www.pdpattesting.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,J S T Electrical Services Ltd,,0,J S T Electrical Services Ltd,Open · Closes 5 pm ,01706 603383,jstelectrical.co.uk,http://jstelectrical.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Plug Electrical Services,5.0,148,Plug Electrical Services,Open 24 hours,07943 095215,plugelectrical.uk,https://plugelectrical.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,AB Appliance Repairs & PAT Testing,5.0,1,AB Appliance Repairs & PAT Testing,Open · Closes 10 pm ,07861 129343,,,False,False
+pat_manchester,2026-12-02T12:25:32,HT Compliance Services Ltd,4.9,7,HT Compliance Services Ltd,Open · Closes 5 pm ,0800 622 6363,htcomplianceservices.co.uk,http://www.htcomplianceservices.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,VOLTECH Electrical Services Ltd.,4.6,12,Electrician,Open 24 hours,,voltech-smarthome.uk,https://www.voltech-smarthome.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Manchester Electric Ltd,5.0,1,Manchester Electric Ltd,Open · Closes 5 pm ,,tidybear.com,http://www.tidybear.com/contact.html,False,False
+pat_manchester,2026-12-02T12:25:32,Prime Voltage ltd,5.0,14,Prime Voltage ltd,Open · Closes 8 pm ,07586 068161,,,False,False
+pat_manchester,2026-12-02T12:25:32,NC Compliance,5.0,1,NC Compliance,,01543 502035,nccompliance.com,http://www.nccompliance.com/,False,False
+pat_manchester,2026-12-02T12:25:32,NEAT Limited,5.0,2,NEAT Limited,Open · Closes 5 pm ,0161 320 5050,neat.ltd.uk,http://neat.ltd.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Fusion Electrical Contractors Stockport & Manchester,5.0,219,Fusion Electrical Contractors Stockport & Manchester,Open · Closes 5 pm ,0161 974 5690,fusion-elec.co.uk,https://www.fusion-elec.co.uk/,False,True
+pat_manchester,2026-12-02T12:25:32,Steels Electrical,5.0,122,Steels Electrical,Open 24 hours,07807 064450,steelselectrical.com,https://steelselectrical.com/,False,False
+pat_manchester,2026-12-02T12:25:32,Patman,5.0,2,Patman,Open now,0161 643 1424,patman1.com,https://www.patman1.com/,False,False
+pat_manchester,2026-12-02T12:25:32,Electriko Electrical Services Manchester,5.0,7,Electriko Electrical Services Manchester,Open 24 hours,0161 452 3677,electriko.co.uk,https://electriko.co.uk/pages/electriko-electrical-services-manchester,False,False
+pat_manchester,2026-12-02T12:25:32,Erudite Training Ltd,4.8,94,Erudite Training Ltd,Open · Closes 4:30 pm ,0161 425 7996,eruditetrainingltd.co.uk,http://www.eruditetrainingltd.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Traceform Emergency Electricians,5.0,28,Traceform Emergency Electricians,Open 24 hours,07777 301818,traceform.co.uk,https://traceform.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Electric-Call Services Ltd,4.7,61,Electric-Call Services Ltd,Open 24 hours,0161 637 0734,electric-call.co.uk,https://electric-call.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Kingsman Technical Services,,0,Kingsman Technical Services,Open · Closes 6 pm ,07300 402668,,,False,False
+pat_manchester,2026-12-02T12:25:32,J. D. Electrics,4.9,97,Electrician,Open · Closes 6 pm ,0161 865 9772,jdelectrics.com,http://jdelectrics.com/,False,False
+pat_manchester,2026-12-02T12:25:32,The Compliance Company Holdings LTD,5.0,67,The Compliance Company Holdings LTD,Open · Closes 6 pm ,07447 194920,thecompliancecompany.uk,https://thecompliancecompany.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Siemens,4.3,222,Siemens,Open · Closes 5 pm ,0161 446 5000,new.siemens.com,https://new.siemens.com/uk/en.html,False,False
+pat_manchester,2026-12-02T12:25:32,Re-CAL Ltd,5.0,11,Re-CAL Ltd,Open · Closes 4 pm ,0161 877 3621,recal.biz,http://www.recal.biz/,False,False
+pat_manchester,2026-12-02T12:25:32,Focus On Testing Ltd,4.9,60,Sponsored,Open · Closes 5 pm ,01282 792535,,,True,False
+pat_manchester,2026-12-02T12:25:32,Greener Amps Ltd,5.0,46,Greener Amps Ltd,Open · Closes 5 pm ,07446 367389,greeneramps.com,https://greeneramps.com/,False,False
+pat_manchester,2026-12-02T12:25:32,Pat Testing Bolton - Kennedy Pat Test,5.0,1,Pat Testing Bolton - Kennedy Pat Test,Open now,01204 323201,kennedypattesting.com,http://kennedypattesting.com/pat-testing-bolton-location-details/,False,False
+pat_manchester,2026-12-02T12:25:32,One Stop,3.8,36,One Stop,Open · Closes 10 pm ,0161 273 1560,onestop.co.uk,https://www.onestop.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Enlighten Electrical,4.3,6,Enlighten Electrical,Open 24 hours,07793 764398,electricianlancashire.co.uk,https://www.electricianlancashire.co.uk/electrician-in-prestwich/,False,False
+pat_manchester,2026-12-02T12:25:32,Fews Electrical and Handyman Services,5.0,13,Fews Electrical and Handyman Services,Open · Closes 5 pm ,07766 218582,fewselectrical.co.uk,http://fewselectrical.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Spark Security Solutions,4.8,21,Spark Security Solutions,Open · Closes 9 pm ,0161 393 9241,sparksecuritysolutions.co.uk,https://sparksecuritysolutions.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Di-Log Test Equipment,5.0,9,Di-Log Test Equipment,Open · Closes 4:30 pm ,0161 877 0322,dilog.co.uk,http://www.dilog.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Able Group,4.5,166,Able Group,Open 24 hours,0344 659 6123,able-group.co.uk,https://www.able-group.co.uk/manchester,False,False
+pat_manchester,2026-12-02T12:25:32,Payne Electrical Services,5.0,268,Payne Electrical Services,Open 24 hours,07762 710540,payneelectrical.co.uk,http://www.payneelectrical.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,CG Compliance & Safety Ltd,4.9,10,CG Compliance & Safety Ltd,Open · Closes 5 pm ,07983 684534,cgcomplianceandsafety.co.uk,http://cgcomplianceandsafety.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Northern PAT 41 elia street belfast,5.0,3,Electrician,Open 24 hours,0845 116 1902,northernpat.co.uk,http://www.northernpat.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Arctech Electrical Services Ltd,5.0,49,Arctech Electrical Services Ltd,Open · Closes 5 pm ,07883 769721,arctech-electrical.co.uk,http://arctech-electrical.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Renovatik kitchen fitter and joinery,4.9,89,Renovatik kitchen fitter and joinery,Open · Closes 6 pm ,07739 635461,renovatik.co.uk,https://www.renovatik.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,M60PAT,5.0,5,Electrical engineer,Open · Closes 8 pm ,07870 762720,m60pat.co.uk,http://www.m60pat.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,VoltEdge Systems Ltd,5.0,15,VoltEdge Systems Ltd,,07908 767901,voltedge-systems.co.uk,https://www.voltedge-systems.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,GPA Electrical,5.0,1,GPA Electrical,Open 24 hours,0161 222 4549,gpaelectrical.co.uk,http://www.gpaelectrical.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,SJB Smart Electricals Ltd,,0,SJB Smart Electricals Ltd,,0161 543 8983,sjbsmartelectricals.com,https://www.sjbsmartelectricals.com/contact/,False,False
+pat_manchester,2026-12-02T12:25:32,Gilchrist Electrical Solutions,5.0,11,Gilchrist Electrical Solutions,Open · Closes 8 pm ,0161 821 0601,gilchrist-es.co.uk,https://gilchrist-es.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Manchester Electrical Services & Inspections,5.0,1,Manchester Electrical Services & Inspections,Open · Closes 5 pm ,0161 400 1855,manchesterelectricalservices.co.uk,https://manchesterelectricalservices.co.uk/,False,False
+pat_manchester,2026-12-02T12:25:32,Pyrolux Systems Ltd,4.5,22,Pyrolux Systems Ltd,Open 24 hours,07599 047799,pyrolux.co.uk,https://pyrolux.co.uk/,False,False
+reseal_manchester,2026-12-02T12:25:14,Miltons Bath Enamel Repair,4.9,122,Miltons Bath Enamel Repair,Open · Closes 7 pm ,0161 521 3408,bathrepairmanchester.co.uk,https://www.bathrepairmanchester.co.uk/,False,False
+reseal_manchester,2026-12-02T12:25:14,Quality Tile Care Ltd,5.0,132,Quality Tile Care Ltd,Open · Closes 5 pm ,07598 913581,qualitytilecare.co.uk,https://www.qualitytilecare.co.uk/,False,False
+reseal_manchester,2026-12-02T12:25:14,R&K Bathroom &Tiling specialist,5.0,1,R&K Bathroom &Tiling specialist,Open · Closes 4:30 pm ,07828 141584,,,False,False
+reseal_manchester,2026-12-02T12:25:14,P&B Tiling Services,5.0,10,P&B Tiling Services,Open · Closes 10 pm ,07448 608718,pbqualitytiling.co.uk,http://pbqualitytiling.co.uk/,False,False
+reseal_manchester,2026-12-02T12:25:14,Manchester Bathroom Fitters And Tiling,4.8,24,Manchester Bathroom Fitters And Tiling,Open · Closes 10 pm ,0161 410 0741,manchesterbathroomfitters.co.uk,https://www.manchesterbathroomfitters.co.uk/,False,False
+reseal_manchester,2026-12-02T12:25:14,Handyman Manchester,4.9,117,Handyman Manchester,Open 24 hours,0161 883 2504,handyman-manchester.net,http://www.handyman-manchester.net/,False,False
+reseal_manchester,2026-12-02T12:25:14,Manchester Tilers,5.0,2,Manchester Tilers,Open · Closes 10 pm ,0161 410 0871,manchester-tilers.co.uk,https://www.manchester-tilers.co.uk/,False,False
+reseal_manchester,2026-12-02T12:25:14,MJ TILING SPECIALIST LTD,4.8,42,MJ TILING SPECIALIST LTD,Open · Closes 5 pm ,07534 479728,mjtilingspecialist.com,http://www.mjtilingspecialist.com/,False,False
+reseal_manchester,2026-12-02T12:25:14,Groutgleam Manchester West,5.0,33,Groutgleam Manchester West,Open · Closes 7 pm ,07824 886845,groutgleam.co.uk,https://groutgleam.co.uk/manchesterwest/,False,False
+reseal_manchester,2026-12-02T12:25:14,Cipher ProClean Ltd.,5.0,5,Cleaners,Open · Closes 7:30 pm ,07472 134193,cipherproclean.com,https://cipherproclean.com/,False,False
+reseal_manchester,2026-12-02T12:25:14,Miltons Bath Re Enamelling Manchester Ltd,4.9,159,Miltons Bath Re Enamelling Manchester Ltd,Open · Closes 7 pm ,0161 768 9780,bathreenamellingmanchester.co.uk,https://bathreenamellingmanchester.co.uk/,False,False
+reseal_manchester,2026-12-02T12:25:14,Bath Repair Service - MAGICMAN,5.0,97,Bath Repair Service - MAGICMAN,Open · Closes 8 pm ,07847 454406,surfacemagicman.co.uk,http://surfacemagicman.co.uk/,False,False
+reseal_manchester2,2026-12-02T12:27:20,DSB Sealants Ltd,5.0,54,DSB Sealants Ltd,Open 24 hours,07531 951139,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Supreme Sealants Ltd,5.0,12,Supreme Sealants Ltd,Open · Closes 4 pm ,07538 842319,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,The Handyman Company Manchester.,5.0,265,,Open 24 hours,07377 434555,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Simple a mastic ltd,5.0,8,Simple a mastic ltd,Open · Closes 5 pm ,07846 571115,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Fantastic Mastic Sealant Services,5.0,30,Fantastic Mastic Sealant Services,Open · Closes 10 pm ,0161 241 5877,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Screwfix Manchester - Ancoats,4.3,474,Screwfix Manchester - Ancoats,Open · Closes 8 pm ,0333 011 2112,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Toolstation Manchester Ancoats,4.6,139,Toolstation Manchester Ancoats,Open · Closes 7 pm ,0330 333 3303,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Madina Plumbing & DIY,5.0,56,Madina Plumbing & DIY,Open · Closes 6 pm ,0161 347 5785,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Machine Mart Openshaw,4.2,110,Machine Mart Openshaw,Open · Closes 6 pm ,0161 223 8376,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Rite Fix DIY,4.8,109,Rite Fix DIY,Open · Closes 6 pm ,0161 256 4500,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Adaptation Supplies,4.7,15,Adaptation Supplies,Open · Closes 4:30 pm ,0161 223 5050,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Truly PVC Limited,4.7,926,Truly PVC Limited,Open · Closes 4:30 pm ,0161 339 4982,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Home Image DIY Ltd,4.3,201,Home Image DIY Ltd,Open · Closes 5 pm ,0161 248 4097,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Jewson Manchester Central,4.4,26,Jewson Manchester Central,Open · Closes 4:30 pm ,0161 205 8812,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Selco Builders Warehouse,4.3,201,Selco Builders Warehouse,Open · Closes 6 pm ,0161 276 1120,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,The Handy Corner,4.5,77,The Handy Corner,Open · Closes 7 pm ,07446 368596,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Bargain LAB,4.0,4,Bargain LAB,Open · Closes 5 pm ,0800 061 4687,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Howarth Timber Manchester,4.5,32,Howarth Timber Manchester,Open · Closes 5 pm ,0161 834 8505,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Truly Conservatory Repairs,4.6,38,Truly Conservatory Repairs,Open · Closes 5 pm ,0161 339 4982,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,General Traffic - Manchester,4.0,48,General Traffic - Manchester,Open · Closes 5 pm ,0161 223 9192,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,GSF Car Parts (Openshaw),3.8,116,Auto parts store,Open · Closes 5:30 pm ,0161 604 2850,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Jedtec Finishing,,0,Jedtec Finishing,Open · Closes 4:30 pm ,0114 254 0600,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,DiySmith,5.0,1,DiySmith,Open · Closes 5 pm,,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,All in One DIY Ltd,4.7,247,All in One DIY Ltd,Open · Closes 5 pm ,0161 848 8880,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Kingsway Plumbing Supplies Ltd,4.4,68,Kingsway Plumbing Supplies Ltd,Open · Closes 4 pm ,0161 249 0066,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Manchester Plumbing Supplies Ltd,4.9,99,Manchester Plumbing Supplies Ltd,Open · Closes 6 pm ,0161 203 6060,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Ash Of Ancoats,4.1,11,Ash Of Ancoats,Open · Closes 4:30 pm ,07526 525912,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Cheetham Plumbing Supplies,4.6,45,Cheetham Plumbing Supplies,Open · Closes 4:30 pm ,0161 795 6444,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,NAPA Auto Parts (Manchester),4.0,215,Auto parts store,Open · Closes 5:30 pm ,0161 870 0600,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,TradePoint Cheetham Hill,4.2,101,TradePoint Cheetham Hill,Open · Closes 8 pm ,0161 832 4200,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Tools Central,5.0,16,Tools Central,Open · Closes 6 pm ,0161 347 5865,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,wilko Collection Point,4.5,2,wilko Collection Point,Open · Closes 8 pm ,0161 223 0030,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Chp Supplies,4.1,22,Chp Supplies,Open · Closes 5 pm ,0161 947 0300,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Plasbuild Hardware Ltd,4.9,106,Plasbuild Hardware Ltd,Open · Closes 4 pm ,0161 848 0771,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Antala Ltd. - Speciality Chemicals,5.0,8,Industrial chemicals wholesaler,Open · Closes 5 pm ,0161 494 1345,,,False,False
+reseal_manchester2,2026-12-02T12:27:20,Screwfix Chorlton,4.5,281,Screwfix Chorlton,Open · Closes 8 pm ,0333 011 2112,,,False,False
+tv_manchester,2026-12-02T12:23:59,TV Wall Mounting - Manchester,5.0,16,TV Wall Mounting - Manchester,Open · Closes 7:30 pm ,07761 533637,mountvision.co.uk,https://www.mountvision.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Mountvision - TV Wall Mount Installation,5.0,238,Mountvision - TV Wall Mount Installation,Open · Closes 7:30 pm ,07761 533637,mountvision.co.uk,https://www.mountvision.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,APTV Tv Repair,4.9,122,APTV Tv Repair,Open · Closes 5 pm ,07398 275377,aptvrepair.co.uk,https://aptvrepair.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,TV SAT Service- professional installation of satellite dishes TV aerials CCTV cameras,4.9,25,TV SAT Service- professional installation of satellite dishes TV aerials CCTV cameras,Open · Closes 5 pm ,07904 220346,en.tvsat-service.co.uk,https://en.tvsat-service.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Stephensons TV Wall Mounting & Joinery,4.6,59,Stephensons TV Wall Mounting & Joinery,Open · Closes 5 pm ,07865 647279,saferuponthewall.co.uk,http://www.saferuponthewall.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Tv Wall Mount Services Bolton,5.0,473,Tv Wall Mount Services Bolton,Open · Closes 9 pm ,07950 332746,tvwallmountservices.co.uk,http://tvwallmountservices.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Media Wall & Panelling by Mountvision,5.0,38,Media Wall & Panelling by Mountvision,Open · Closes 6 pm ,07761 533637,mountvision.co.uk,https://www.mountvision.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Mister T Wall Mount Your TV,5.0,114,Mister T Wall Mount Your TV,,07779 688861,tvwallmountservice.co.uk,https://tvwallmountservice.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,AC TV Smart TV Repairs.,4.7,331,Television repair service,Open · Closes 10 pm ,0161 223 2576,ac-tv.co.uk,https://www.ac-tv.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,JM Interiors LTD,5.0,13,JM Interiors LTD,Open · Closes 6 pm ,07594 828412,,,False,False
+tv_manchester,2026-12-02T12:23:59,LB Electrical & Media Walls,5.0,10,LB Electrical & Media Walls,Open · Closes 6 pm ,07549 998797,lb-electricalmediawalls.co.uk,https://lb-electricalmediawalls.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Fast Trak Digital,5.0,128,Fast Trak Digital,Open · Closes 9 pm ,07590 978365,fasttrakdigital.co.uk,http://fasttrakdigital.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,inHome Tech,4.9,154,inHome Tech,Open · Closes 5 pm ,0161 710 2055,inhometech.co.uk,https://inhometech.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,S & S Aerials,5.0,203,S & S Aerials,Open · Closes 9 pm ,07768 600180,ssaerials.co.uk,https://www.ssaerials.co.uk/contact.php,False,False
+tv_manchester,2026-12-02T12:23:59,Manchester TV Aerials,4.9,32,Manchester TV Aerials,Open · Closes 6 pm ,07838 124301,manchester-aerials.co.uk,http://www.manchester-aerials.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,TV Wall Mounting North West - Professional TV Wall Mounting,,0,TV Wall Mounting North West - Professional TV Wall Mounting,Open 24 hours,0800 669 6509,,,False,False
+tv_manchester,2026-12-02T12:23:59,Evolution Data & Digital,4.9,55,Evolution Data & Digital,Open · Closes 8 pm ,0161 399 1757,evolutiondatadigital.com,https://evolutiondatadigital.com/,False,False
+tv_manchester,2026-12-02T12:23:59,North West Aerials,4.6,10,North West Aerials,Open · Closes 8 pm ,0161 327 2817,northwestaerials.co.uk,https://www.northwestaerials.co.uk/branches/manchester,False,False
+tv_manchester,2026-12-02T12:23:59,Aerial Express Manchester,1.0,1,Aerial Express Manchester,Open · Closes 9 pm ,0161 452 3670,aerialandsatelliteexpress.co.uk,https://aerialandsatelliteexpress.co.uk/manchester/,False,False
+tv_manchester,2026-12-02T12:23:59,Aerialflix,4.9,66,Aerialflix,Open · Closes 8 pm ,07961 443478,aerialflix.tv,http://www.aerialflix.tv/,False,True
+tv_manchester,2026-12-02T12:23:59,CamConectsUK Limited,5.0,5,CamConectsUK Limited,Open 24 hours,07818 621826,camconnects.co.uk,http://www.camconnects.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,"Starlink, Aerial & Sky Services Stockport",5.0,44,Antenna service,Open 24 hours,0161 432 8568,aerial-sky.co.uk,http://www.aerial-sky.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Alkrington Aerials,4.8,18,Alkrington Aerials,Open · Closes 9 pm ,0161 643 5539,,,False,False
+tv_manchester,2026-12-02T12:23:59,Home Image DIY Ltd,4.3,201,Home Image DIY Ltd,Open · Closes 5 pm ,0161 248 4097,homeimagediy.co.uk,http://www.homeimagediy.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,AY Install,5.0,7,AY Install,Open · Closes 10 pm ,07728 290537,ay-install.com,https://www.ay-install.com/,False,False
+tv_manchester,2026-12-02T12:23:59,My Renovation Masters LTD,5.0,29,My Renovation Masters LTD,Open 24 hours,07507 516517,myrenovationmasters.co.uk,https://myrenovationmasters.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,ARM Builds,5.0,126,ARM Builds,Open 24 hours,07915 052482,armbuilds.co.uk,https://www.armbuilds.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Rochdale TV aerials,5.0,3,Rochdale TV aerials,Open · Closes 7 pm ,0161 399 0215,rochdaleaerials.co.uk,https://rochdaleaerials.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Curzon Aerials,5.0,131,Curzon Aerials,Open · Closes 10 pm ,0161 657 2360,curzonaerials.co.uk,https://www.curzonaerials.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Alpeng Handyman Services,5.0,9,Alpeng Handyman Services,Open · Closes 7:30 pm ,07825 950761,alpeng.co.uk,https://alpeng.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Handyman Manchester,4.9,117,Handyman Manchester,Open 24 hours,0161 883 2504,handyman-manchester.net,http://www.handyman-manchester.net/,False,False
+tv_manchester,2026-12-02T12:23:59,Trans-Am Aerial Solutions,5.0,15,Trans-Am Aerial Solutions,Open · Closes 9 pm ,07594 057291,,,False,False
+tv_manchester,2026-12-02T12:23:59,RN Electrical Services,5.0,141,RN Electrical Services,Open · Closes 6 pm ,07976 837343,rnelectricalservices.co.uk,http://rnelectricalservices.co.uk/,False,True
+tv_manchester,2026-12-02T12:23:59,Handyman Yanchi HomeWorks,4.8,6,Handyman Yanchi HomeWorks,Open 24 hours,07851 307137,yanchihomeworks.co.uk,https://yanchihomeworks.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Ashley TV Aerials Ltd,5.0,1,Ashley TV Aerials Ltd,Open · Closes 6 pm ,07838 124301,ashleyaerials.org.uk,http://www.ashleyaerials.org.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Absolutedigitalservices,5.0,288,Absolutedigitalservices,Open · Closes 9 pm ,07707 318695,absolutedigitalservices.co.uk,https://absolutedigitalservices.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Handyman_Coelis,5.0,8,,,07521 146781,instagram.com,https://www.instagram.com/coelis_handyman/,False,False
+tv_manchester,2026-12-02T12:23:59,North-West TV Wall Mounting,,0,North-West TV Wall Mounting,,07938 351141,,,False,False
+tv_manchester,2026-12-02T12:23:59,Manchesters handyman team,4.7,28,Manchesters handyman team,Open · Closes 6 pm ,07957 966298,manchestershandymanteam.co.uk,http://manchestershandymanteam.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,"Flat Pack furniture Assembly (Manchester, Stockport, Tameside)",5.0,27,Custom home builder,Open 24 hours,0161 883 0302,manchesterhandyman.co.uk,http://www.manchesterhandyman.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,DB Comms And Electrical,3.0,6,DB Comms And Electrical,Open 24 hours,07740 782483,dbcomms-and-electrical-ltd.ueniweb.com,https://dbcomms-and-electrical-ltd.ueniweb.com/,False,False
+tv_manchester,2026-12-02T12:23:59,TV Wall Mount Service,4.8,6,TV Wall Mount Service,Open 24 hours,07474 800700,tv-wall-mount-service.ueniweb.com,https://tv-wall-mount-service.ueniweb.com/,False,False
+tv_manchester,2026-12-02T12:23:59,Easyview Aerials,4.7,7,Easyview Aerials,Open · Closes 8 pm ,07530 370080,easyviewaerials.co.uk,https://easyviewaerials.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,WAVEFORM AERIAL AND SATELLITE INSTALLATION,4.7,43,WAVEFORM AERIAL AND SATELLITE INSTALLATION,Open · Closes 6:30 pm ,07974 231276,waveform-aerials.co.uk,http://www.waveform-aerials.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Fusion Electrical Contractors Stockport & Manchester,5.0,219,Fusion Electrical Contractors Stockport & Manchester,Open · Closes 5 pm ,0161 974 5690,fusion-elec.co.uk,https://www.fusion-elec.co.uk/,False,True
+tv_manchester,2026-12-02T12:23:59,Evolve TV Wall Mounting,,0,Evolve TV Wall Mounting,Open 24 hours,07517 137722,,,False,False
+tv_manchester,2026-12-02T12:23:59,GM Comms & Electrical,4.6,7,GM Comms & Electrical,Temporarily closed,0161 879 4821,,,False,False
+tv_manchester,2026-12-02T12:23:59,NorthWest Aerials Ltd,5.0,6,NorthWest Aerials Ltd,Temporarily closed,0161 793 1383,northwestaerialsltd.co.uk,http://www.northwestaerialsltd.co.uk/,False,False
+tv_manchester,2026-12-02T12:23:59,Lighten Joinery and Handyman Services,4.9,91,Lighten Joinery and Handyman Services,Temporarily closed,,instagram.com,https://www.instagram.com/lighten_handyman_services/,False,False
